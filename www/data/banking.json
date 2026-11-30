@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-23T19:59:46+01:00",
+  "generated": "2026-11-30T20:58:15+01:00",
   "livrets": [
     {
       "nom": "Livret A",
@@ -108,45 +108,38 @@
   "livrets_boostes": [
     {
       "banque": "Distingo Bank",
-      "taux": "4,50 %",
-      "duree": "3 mois",
-      "plafond": "voir site",
+      "taux": "voir site",
+      "duree": "boosté",
+      "plafond": "150 000 €",
       "lien": "https://www.distingo.com"
     },
     {
       "banque": "Zesto (Renault)",
-      "taux": "0,80 %",
+      "taux": "voir site",
       "duree": "boosté",
-      "plafond": "voir site",
+      "plafond": "100 000 €",
       "lien": "https://www.renaultbank.fr"
     },
     {
       "banque": "Cashbee",
-      "taux": "4,00 %",
-      "duree": "6 mois",
-      "plafond": "voir site",
+      "taux": "voir site",
+      "duree": "boosté",
+      "plafond": "75 000 €",
       "lien": "https://www.cashbee.fr"
     },
     {
       "banque": "Placement Direct",
-      "taux": "4,00 %",
-      "duree": "6 mois",
-      "plafond": "voir site",
+      "taux": "voir site",
+      "duree": "boosté",
+      "plafond": "100 000 €",
       "lien": "https://www.placementdirect.fr"
     },
     {
       "banque": "Meilleurtaux",
-      "taux": "4,00 %",
-      "duree": "6 mois",
-      "plafond": "voir site",
+      "taux": "voir site",
+      "duree": "boosté",
+      "plafond": "100 000 €",
       "lien": "https://placement.meilleurtaux.com"
-    },
-    {
-      "banque": "Ramify",
-      "taux": "4,05 %",
-      "duree": "6 mois",
-      "plafond": "voir site",
-      "lien": "https://www.ramify.fr"
     }
   ],
   "top_actions": [
