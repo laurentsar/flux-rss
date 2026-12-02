@@ -1,80 +1,8 @@
 {
- "generated": "2026-12-02T07:15:10+01:00",
+ "generated": "2026-12-02T19:15:04+01:00",
  "source": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
- "count": 26,
+ "count": 22,
  "programmes": [
-  {
-   "title": "Valence-Romans / Aurillac",
-   "date": "2026-12-02",
-   "time": "06:57",
-   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Bayonne / Castres",
-   "date": "2026-12-02",
-   "time": "08:33",
-   "desc": "Cette saison, les équipes CANAL+ déploieront leur savoir-faire avec toujours plus de pédagogie au service des abonnés, fins connaisseurs com",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "La Rochelle / Perpignan",
-   "date": "2026-12-02",
-   "time": "10:17",
-   "desc": "Cette saison, les équipes CANAL+ déploieront leur savoir-faire avec toujours plus de pédagogie au service des abonnés, fins connaisseurs com",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Lyon / Toulouse",
-   "date": "2026-12-02",
-   "time": "16:22",
-   "desc": "Leader du Top 14 après 9 journées, Toulouse se déplace sur la pelouse de Lyon, pour le compte de la 10e journée, avec des Toulousains qui so",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
   {
    "title": "ASM Clermont / Toulon",
    "date": "2026-12-02",
