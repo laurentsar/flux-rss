@@ -1,44 +1,8 @@
 {
- "generated": "2026-12-02T19:15:04+01:00",
+ "generated": "2026-12-03T07:15:06+01:00",
  "source": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
- "count": 22,
+ "count": 37,
  "programmes": [
-  {
-   "title": "ASM Clermont / Toulon",
-   "date": "2026-12-02",
-   "time": "18:08",
-   "desc": "Pour clôturer cette 10e journée, Clermont reçoit Toulon. Malheureusement, le début de saison des Clermontois est loin de leurs attentes init",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Bordeaux-Bègles / Montpellier",
-   "date": "2026-12-02",
-   "time": "23:30",
-   "desc": "L'affiche de cette 10e journée du Top 14 oppose Bordeaux-Bègles à Montpellier, les deux équipes disposant du même nombre de points après 9 j",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
   {
    "title": "Provence Rugby / Montauban",
    "date": "2026-12-03",
@@ -122,30 +86,16 @@
   {
    "title": "Après-match Pro D2",
    "date": "2026-12-03",
-   "time": "22:50",
+   "time": "22:51",
    "desc": "Suite à la rencontre de Pro D2, le magazine passe en revue les dernières actualités, les réactions des joueurs et des coachs et propose les ",
    "chaine": [
-    "Canal+ Live 1"
+    "Canal+ Live 1",
+    "Canal+ Sport"
    ],
    "tvg": {
     "Canal+ Live 1": [
      "CANAL+LIVE.1.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Après-match Pro D2",
-   "date": "2026-12-03",
-   "time": "22:52",
-   "desc": "Suite à la rencontre de Pro D2, le magazine passe en revue les dernières actualités, les réactions des joueurs et des coachs et propose les ",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
+    ],
     "Canal+ Sport": [
      "CANAL+SPORT.fr"
     ]
@@ -328,7 +278,7 @@
   {
    "title": "Soir de rugby avant-match",
    "date": "2026-12-04",
-   "time": "20:51",
+   "time": "20:52",
    "desc": "\"Soir de rugby avant-match\" présente les dernières informations de la rencontre de rugby à venir, avec les compositions des équipes et l'amb",
    "chaine": [
     "Canal+ Sport"
@@ -406,6 +356,372 @@
    "date": "2026-12-04",
    "time": "22:51",
    "desc": "Tous les résumés des matches de Pro D2 de la soirée, des interviews et des analyses, avec les experts de la chaîne. Plus, avant chaque journ",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Béziers / Brive",
+   "date": "2026-12-05",
+   "time": "07:48",
+   "desc": "Auteur d'un début de saison compliqué, Béziers doit absolument prendre le maximum de points à domicile pour s'éloigner de la zone dangereuse",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Oyonnax / Grenoble",
+   "date": "2026-12-05",
+   "time": "09:31",
+   "desc": "C'est un duel entre deux prétendants à la montée qui se profile ce soir, avec une équipe Oyonnax bien décidée à s'imposer sur son terrain.",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby magazine Occitanie",
+   "date": "2026-12-05",
+   "time": "12:37",
+   "desc": "Magazine sportif",
+   "chaine": [
+    "France 3 - Languedoc",
+    "France 3 - Midi-Pyrénées"
+   ],
+   "tvg": {
+    "France 3 - Languedoc": [
+     "France.3.-.Languedoc.fr"
+    ],
+    "France 3 - Midi-Pyrénées": [
+     "France.3.-.Midi-Pyrénées.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby magazine Nouvelle Aquitaine",
+   "date": "2026-12-05",
+   "time": "12:37",
+   "desc": "Magazine sportif",
+   "chaine": [
+    "France 3 - Aquitaine"
+   ],
+   "tvg": {
+    "France 3 - Aquitaine": [
+     "France.3.-.Aquitaine.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby magazine Nouvelle Aquitaine",
+   "date": "2026-12-05",
+   "time": "12:40",
+   "desc": "Magazine sportif",
+   "chaine": [
+    "France 3 Nouvelle Aquitaine"
+   ],
+   "tvg": {
+    "France 3 Nouvelle Aquitaine": [
+     "France.3.Nouvelle.Aquitaine.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Toulouse / Racing 92",
+   "date": "2026-12-05",
+   "time": "14:20",
+   "desc": "Un match a priori déséquilibré entre le leader toulousain et le Racing 92, qui occupait le 11e rang après neuf journées avec seulement trois",
+   "chaine": [
+    "Canal+ Live 1",
+    "Canal+ Sport 360"
+   ],
+   "tvg": {
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
+    ],
+    "Canal+ Sport 360": [
+     "CANAL+SPORT360.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Avant-match Top 14",
+   "date": "2026-12-05",
+   "time": "16:15",
+   "desc": "Le résumé des conférences de presse des protagonistes, les enjeux de la rencontre, et la présentation des deux équipes en lice à découvrir d",
+   "chaine": [
+    "Canal+"
+   ],
+   "tvg": {
+    "Canal+": [
+     "CANAL+.UHD.HDR.fr",
+     "CANAL+.UHD.fr",
+     "CANAL+.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Montpellier / La Rochelle",
+   "date": "2026-12-05",
+   "time": "16:25",
+   "desc": "Troisième à l'issue de la 9e journée, Montpellier entend bien faire plier La Rochelle devant son public, et rester au contact des deux forma",
+   "chaine": [
+    "Canal+ Live 2",
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Live 2": [
+     "CANAL+LIVE.2.fr"
+    ],
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Multiplex",
+   "date": "2026-12-05",
+   "time": "16:27",
+   "desc": "Au programme de ce multiplex, cet après-midi : Perpignan / Clermont, Vannes / Bayonne, Castres / Lyon et Montpellier / La Rochelle.",
+   "chaine": [
+    "Canal+"
+   ],
+   "tvg": {
+    "Canal+": [
+     "CANAL+.UHD.HDR.fr",
+     "CANAL+.UHD.fr",
+     "CANAL+.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Castres / Lyon",
+   "date": "2026-12-05",
+   "time": "16:30",
+   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
+   "chaine": [
+    "Canal+ Live 3"
+   ],
+   "tvg": {
+    "Canal+ Live 3": [
+     "CANAL+LIVE.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Perpignan / ASM Clermont",
+   "date": "2026-12-05",
+   "time": "16:30",
+   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
+   "chaine": [
+    "Canal+ Live 4"
+   ],
+   "tvg": {
+    "Canal+ Live 4": [
+     "CANAL+LIVE.4.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Vannes / Bayonne",
+   "date": "2026-12-05",
+   "time": "16:30",
+   "desc": "Les promus vannetais ont connu un début de saison difficile mais ont redressé la barre lors des dernières journées, avec notamment une victo",
+   "chaine": [
+    "Canal+ Live 5"
+   ],
+   "tvg": {
+    "Canal+ Live 5": [
+     "CANAL+LIVE.5.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Débrief Top 14",
+   "date": "2026-12-05",
+   "time": "18:35",
+   "desc": "Les premières réactions après le match de Top 14, les analyses à chaud de la rencontre et l'état d'esprit des joueurs à la sortie de la pelo",
+   "chaine": [
+    "Canal+"
+   ],
+   "tvg": {
+    "Canal+": [
+     "CANAL+.UHD.HDR.fr",
+     "CANAL+.UHD.fr",
+     "CANAL+.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Canal Rugby Club - 1re édition",
+   "date": "2026-12-05",
+   "time": "19:39",
+   "desc": "Le Canal Rugby Club met à l'honneur le Top 14, des reportages \"inside\" et des interviews de personnalités du rugby afin de décrypter les enj",
+   "chaine": [
+    "Canal+",
+    "Canal+ Live 1"
+   ],
+   "tvg": {
+    "Canal+": [
+     "CANAL+.UHD.HDR.fr",
+     "CANAL+.UHD.fr",
+     "CANAL+.fr"
+    ],
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Avant-match Top 14",
+   "date": "2026-12-05",
+   "time": "20:54",
+   "desc": "Le résumé des conférences de presse des protagonistes, les enjeux de la rencontre, et la présentation des deux équipes en lice à découvrir d",
+   "chaine": [
+    "Canal+",
+    "Canal+ Live 1"
+   ],
+   "tvg": {
+    "Canal+": [
+     "CANAL+.UHD.HDR.fr",
+     "CANAL+.UHD.fr",
+     "CANAL+.fr"
+    ],
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Pau / Stade Français Paris",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "desc": "Invaincus sur leur pelouse, les Palois veulent faire du Stade du Hameau une forteresse pour consolider leur place directement qualificative ",
+   "chaine": [
+    "Canal+",
+    "Canal+ Live 1"
+   ],
+   "tvg": {
+    "Canal+": [
+     "CANAL+.UHD.HDR.fr",
+     "CANAL+.UHD.fr",
+     "CANAL+.fr"
+    ],
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Canal Rugby Club le débrief",
+   "date": "2026-12-05",
+   "time": "22:57",
+   "desc": "Le Canal Rugby Club, l'émission référence du rugby encadre le grand match en prime avec un avant match complet et un debrief. L'ensemble des",
+   "chaine": [
+    "Canal+",
+    "Canal+ Live 1"
+   ],
+   "tvg": {
+    "Canal+": [
+     "CANAL+.UHD.HDR.fr",
+     "CANAL+.UHD.fr",
+     "CANAL+.fr"
+    ],
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Pau / Stade Français Paris",
+   "date": "2026-12-06",
+   "time": "00:40",
+   "desc": "Invaincus sur leur pelouse, les Palois veulent faire du Stade du Hameau une forteresse pour consolider leur place directement qualificative ",
    "chaine": [
     "Canal+ Sport"
    ],
