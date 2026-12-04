@@ -1,44 +1,8 @@
 {
- "generated": "2026-12-04T07:15:07+01:00",
+ "generated": "2026-12-04T19:15:06+01:00",
  "source": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
- "count": 40,
+ "count": 38,
  "programmes": [
-  {
-   "title": "Biarritz / Provence Rugby",
-   "date": "2026-12-04",
-   "time": "07:24",
-   "desc": "Larges vainqueurs de Montauban (48-18) lors de la 12e journée, Provence Rugby demeure au contact du leader Oyonnax avant ce déplacement à Bi",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Biarritz / Provence Rugby",
-   "date": "2026-12-04",
-   "time": "17:04",
-   "desc": "Larges vainqueurs de Montauban (48-18) lors de la 12e journée, Provence Rugby demeure au contact du leader Oyonnax avant ce déplacement à Bi",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
   {
    "title": "Soir de rugby avant-match",
    "date": "2026-12-04",
