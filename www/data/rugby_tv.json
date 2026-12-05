@@ -1,226 +1,12 @@
 {
- "generated": "2026-12-04T19:15:06+01:00",
+ "generated": "2026-12-05T07:15:06+01:00",
  "source": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
  "count": 38,
  "programmes": [
   {
-   "title": "Soir de rugby avant-match",
-   "date": "2026-12-04",
-   "time": "18:50",
-   "desc": "\"Soir de rugby avant-match\" présente les dernières informations de la rencontre de rugby à venir, avec les compositions des équipes et l'amb",
-   "chaine": [
-    "Canal+ Live 1",
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Live 1": [
-     "CANAL+LIVE.1.fr"
-    ],
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Béziers / Brive",
-   "date": "2026-12-04",
-   "time": "19:00",
-   "desc": "Auteur d'un début de saison compliqué, Béziers doit absolument prendre le maximum de points à domicile pour s'éloigner de la zone dangereuse",
-   "chaine": [
-    "Canal+ Live 1",
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Live 1": [
-     "CANAL+LIVE.1.fr"
-    ],
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Aurillac / Soyaux-Angoulême",
-   "date": "2026-12-04",
-   "time": "19:25",
-   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
-   "chaine": [
-    "Canal+ Live 3"
-   ],
-   "tvg": {
-    "Canal+ Live 3": [
-     "CANAL+LIVE.3.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Montauban / Valence-Romans",
-   "date": "2026-12-04",
-   "time": "19:25",
-   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
-   "chaine": [
-    "Canal+ Live 4"
-   ],
-   "tvg": {
-    "Canal+ Live 4": [
-     "CANAL+LIVE.4.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Nevers / Dax",
-   "date": "2026-12-04",
-   "time": "19:25",
-   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
-   "chaine": [
-    "Canal+ Live 5"
-   ],
-   "tvg": {
-    "Canal+ Live 5": [
-     "CANAL+LIVE.5.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Nice / Colomiers",
-   "date": "2026-12-04",
-   "time": "19:25",
-   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
-   "chaine": [
-    "Canal+ Live 6"
-   ],
-   "tvg": {
-    "Canal+ Live 6": [
-     "CANAL+LIVE.6.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Soir de rugby avant-match",
-   "date": "2026-12-04",
-   "time": "20:50",
-   "desc": "\"Soir de rugby avant-match\" présente les dernières informations de la rencontre de rugby à venir, avec les compositions des équipes et l'amb",
-   "chaine": [
-    "Canal+ Live 1"
-   ],
-   "tvg": {
-    "Canal+ Live 1": [
-     "CANAL+LIVE.1.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Soir de rugby avant-match",
-   "date": "2026-12-04",
-   "time": "20:52",
-   "desc": "\"Soir de rugby avant-match\" présente les dernières informations de la rencontre de rugby à venir, avec les compositions des équipes et l'amb",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Narbonne / Agen",
-   "date": "2026-12-04",
-   "time": "20:55",
-   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
-   "chaine": [
-    "Canal+ Live 2"
-   ],
-   "tvg": {
-    "Canal+ Live 2": [
-     "CANAL+LIVE.2.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Oyonnax / Grenoble",
-   "date": "2026-12-04",
-   "time": "21:00",
-   "desc": "C'est un duel entre deux prétendants à la montée qui se profile ce soir, avec une équipe Oyonnax bien décidée à s'imposer sur son terrain.",
-   "chaine": [
-    "Canal+ Live 1",
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Live 1": [
-     "CANAL+LIVE.1.fr"
-    ],
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Soir de rugby",
-   "date": "2026-12-04",
-   "time": "22:51",
-   "desc": "Tous les résumés des matches de Pro D2 de la soirée, des interviews et des analyses, avec les experts de la chaîne. Plus, avant chaque journ",
-   "chaine": [
-    "Canal+ Live 1",
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Live 1": [
-     "CANAL+LIVE.1.fr"
-    ],
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
    "title": "Béziers / Brive",
    "date": "2026-12-05",
-   "time": "07:47",
+   "time": "07:46",
    "desc": "Auteur d'un début de saison compliqué, Béziers doit absolument prendre le maximum de points à domicile pour s'éloigner de la zone dangereuse",
    "chaine": [
     "Canal+ Sport"
@@ -238,7 +24,7 @@
   {
    "title": "Oyonnax / Grenoble",
    "date": "2026-12-05",
-   "time": "09:31",
+   "time": "09:30",
    "desc": "C'est un duel entre deux prétendants à la montée qui se profile ce soir, avec une équipe Oyonnax bien décidée à s'imposer sur son terrain.",
    "chaine": [
     "Canal+ Sport"
@@ -499,17 +285,31 @@
    "time": "20:54",
    "desc": "Le résumé des conférences de presse des protagonistes, les enjeux de la rencontre, et la présentation des deux équipes en lice à découvrir d",
    "chaine": [
-    "Canal+",
     "Canal+ Live 1"
+   ],
+   "tvg": {
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Avant-match Top 14",
+   "date": "2026-12-05",
+   "time": "20:55",
+   "desc": "Le résumé des conférences de presse des protagonistes, les enjeux de la rencontre, et la présentation des deux équipes en lice à découvrir d",
+   "chaine": [
+    "Canal+"
    ],
    "tvg": {
     "Canal+": [
      "CANAL+.UHD.HDR.fr",
      "CANAL+.UHD.fr",
      "CANAL+.fr"
-    ],
-    "Canal+ Live 1": [
-     "CANAL+LIVE.1.fr"
     ]
    },
    "cats": [
@@ -568,7 +368,7 @@
   {
    "title": "Pau / Stade Français Paris",
    "date": "2026-12-06",
-   "time": "00:41",
+   "time": "00:43",
    "desc": "Invaincus sur leur pelouse, les Palois veulent faire du Stade du Hameau une forteresse pour consolider leur place directement qualificative ",
    "chaine": [
     "Canal+ Sport"
@@ -754,6 +554,186 @@
     ],
     "Canal+ Live 1": [
      "CANAL+LIVE.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Montpellier / La Rochelle",
+   "date": "2026-12-07",
+   "time": "08:44",
+   "desc": "Troisième à l'issue de la 9e journée, Montpellier entend bien faire plier La Rochelle devant son public, et rester au contact des deux forma",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Perpignan / ASM Clermont",
+   "date": "2026-12-07",
+   "time": "10:29",
+   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Canal Rugby Club - 1re édition",
+   "date": "2026-12-07",
+   "time": "12:15",
+   "desc": "Le Canal Rugby Club met à l'honneur le Top 14, des reportages \"inside\" et des interviews de personnalités du rugby afin de décrypter les enj",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Pau / Stade Français Paris",
+   "date": "2026-12-07",
+   "time": "13:25",
+   "desc": "Invaincus sur leur pelouse, les Palois veulent faire du Stade du Hameau une forteresse pour consolider leur place directement qualificative ",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Aurillac / Soyaux-Angoulême",
+   "date": "2026-12-07",
+   "time": "15:10",
+   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Montauban / Valence-Romans",
+   "date": "2026-12-07",
+   "time": "16:53",
+   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Toulouse / Racing 92",
+   "date": "2026-12-07",
+   "time": "18:36",
+   "desc": "Un match a priori déséquilibré entre le leader toulousain et le Racing 92, qui occupait le 11e rang après neuf journées avec seulement trois",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Canal Rugby Club",
+   "date": "2026-12-07",
+   "time": "20:23",
+   "desc": "Le magazine met à l'honneur le Top 14 dont les rencontres sont proposées en exclusivité et en intégralité sur les chaînes Canal+. L'émission",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Toulon / Bordeaux-Bègles",
+   "date": "2026-12-07",
+   "time": "21:00",
+   "desc": "La 11e journée prend fin avec le choc entre le RCT et l'UBB, à Mayol. Les deux clubs occupent le haut du tableau, mais avantage aux Girondin",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Canal Rugby Club le débrief",
+   "date": "2026-12-07",
+   "time": "22:44",
+   "desc": "Le Canal Rugby Club, l'émission référence du rugby encadre le grand match en prime avec un avant match complet et un debrief. L'ensemble des",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
     ]
    },
    "cats": [
