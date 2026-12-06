@@ -1,156 +1,8 @@
 {
- "generated": "2026-12-05T19:15:05+01:00",
+ "generated": "2026-12-06T07:15:07+01:00",
  "source": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
- "count": 26,
+ "count": 23,
  "programmes": [
-  {
-   "title": "Débrief Top 14",
-   "date": "2026-12-05",
-   "time": "18:35",
-   "desc": "Les premières réactions après le match de Top 14, les analyses à chaud de la rencontre et l'état d'esprit des joueurs à la sortie de la pelo",
-   "chaine": [
-    "Canal+"
-   ],
-   "tvg": {
-    "Canal+": [
-     "CANAL+.UHD.HDR.fr",
-     "CANAL+.UHD.fr",
-     "CANAL+.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Canal Rugby Club - 1re édition",
-   "date": "2026-12-05",
-   "time": "19:39",
-   "desc": "Le Canal Rugby Club met à l'honneur le Top 14, des reportages \"inside\" et des interviews de personnalités du rugby afin de décrypter les enj",
-   "chaine": [
-    "Canal+",
-    "Canal+ Live 1"
-   ],
-   "tvg": {
-    "Canal+": [
-     "CANAL+.UHD.HDR.fr",
-     "CANAL+.UHD.fr",
-     "CANAL+.fr"
-    ],
-    "Canal+ Live 1": [
-     "CANAL+LIVE.1.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Avant-match Top 14",
-   "date": "2026-12-05",
-   "time": "20:54",
-   "desc": "Le résumé des conférences de presse des protagonistes, les enjeux de la rencontre, et la présentation des deux équipes en lice à découvrir d",
-   "chaine": [
-    "Canal+ Live 1"
-   ],
-   "tvg": {
-    "Canal+ Live 1": [
-     "CANAL+LIVE.1.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Avant-match Top 14",
-   "date": "2026-12-05",
-   "time": "20:55",
-   "desc": "Le résumé des conférences de presse des protagonistes, les enjeux de la rencontre, et la présentation des deux équipes en lice à découvrir d",
-   "chaine": [
-    "Canal+"
-   ],
-   "tvg": {
-    "Canal+": [
-     "CANAL+.UHD.HDR.fr",
-     "CANAL+.UHD.fr",
-     "CANAL+.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Pau / Stade Français Paris",
-   "date": "2026-12-05",
-   "time": "21:00",
-   "desc": "Invaincus sur leur pelouse, les Palois veulent faire du Stade du Hameau une forteresse pour consolider leur place directement qualificative ",
-   "chaine": [
-    "Canal+",
-    "Canal+ Live 1"
-   ],
-   "tvg": {
-    "Canal+": [
-     "CANAL+.UHD.HDR.fr",
-     "CANAL+.UHD.fr",
-     "CANAL+.fr"
-    ],
-    "Canal+ Live 1": [
-     "CANAL+LIVE.1.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Canal Rugby Club le débrief",
-   "date": "2026-12-05",
-   "time": "22:57",
-   "desc": "Le Canal Rugby Club, l'émission référence du rugby encadre le grand match en prime avec un avant match complet et un debrief. L'ensemble des",
-   "chaine": [
-    "Canal+",
-    "Canal+ Live 1"
-   ],
-   "tvg": {
-    "Canal+": [
-     "CANAL+.UHD.HDR.fr",
-     "CANAL+.UHD.fr",
-     "CANAL+.fr"
-    ],
-    "Canal+ Live 1": [
-     "CANAL+LIVE.1.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Pau / Stade Français Paris",
-   "date": "2026-12-06",
-   "time": "00:43",
-   "desc": "Invaincus sur leur pelouse, les Palois veulent faire du Stade du Hameau une forteresse pour consolider leur place directement qualificative ",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
   {
    "title": "Castres / Lyon",
    "date": "2026-12-06",
@@ -208,50 +60,18 @@
   {
    "title": "Canal Rugby Club",
    "date": "2026-12-06",
-   "time": "20:24",
-   "desc": "Le magazine met à l'honneur le Top 14 dont les rencontres sont proposées en exclusivité et en intégralité sur les chaînes Canal+. L'émission",
-   "chaine": [
-    "Canal+ Live 1"
-   ],
-   "tvg": {
-    "Canal+ Live 1": [
-     "CANAL+LIVE.1.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Canal Rugby Club",
-   "date": "2026-12-06",
    "time": "20:25",
    "desc": "Le magazine met à l'honneur le Top 14 dont les rencontres sont proposées en exclusivité et en intégralité sur les chaînes Canal+. L'émission",
    "chaine": [
-    "Canal+"
+    "Canal+",
+    "Canal+ Live 1"
    ],
    "tvg": {
     "Canal+": [
      "CANAL+.UHD.HDR.fr",
      "CANAL+.UHD.fr",
      "CANAL+.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Avant-match Top 14",
-   "date": "2026-12-06",
-   "time": "21:01",
-   "desc": "Le résumé des conférences de presse des protagonistes, les enjeux de la rencontre, et la présentation des deux équipes en lice à découvrir d",
-   "chaine": [
-    "Canal+ Live 1"
-   ],
-   "tvg": {
+    ],
     "Canal+ Live 1": [
      "CANAL+LIVE.1.fr"
     ]
@@ -267,13 +87,17 @@
    "time": "21:02",
    "desc": "Le résumé des conférences de presse des protagonistes, les enjeux de la rencontre, et la présentation des deux équipes en lice à découvrir d",
    "chaine": [
-    "Canal+"
+    "Canal+",
+    "Canal+ Live 1"
    ],
    "tvg": {
     "Canal+": [
      "CANAL+.UHD.HDR.fr",
      "CANAL+.UHD.fr",
      "CANAL+.fr"
+    ],
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
     ]
    },
    "cats": [
@@ -332,7 +156,7 @@
   {
    "title": "Montpellier / La Rochelle",
    "date": "2026-12-07",
-   "time": "08:44",
+   "time": "08:43",
    "desc": "Troisième à l'issue de la 9e journée, Montpellier entend bien faire plier La Rochelle devant son public, et rester au contact des deux forma",
    "chaine": [
     "Canal+ Sport"
@@ -350,7 +174,7 @@
   {
    "title": "Perpignan / ASM Clermont",
    "date": "2026-12-07",
-   "time": "10:29",
+   "time": "10:28",
    "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
    "chaine": [
     "Canal+ Sport"
@@ -368,7 +192,7 @@
   {
    "title": "Canal Rugby Club - 1re édition",
    "date": "2026-12-07",
-   "time": "12:15",
+   "time": "12:14",
    "desc": "Le Canal Rugby Club met à l'honneur le Top 14, des reportages \"inside\" et des interviews de personnalités du rugby afin de décrypter les enj",
    "chaine": [
     "Canal+ Sport"
@@ -458,7 +282,7 @@
   {
    "title": "Canal Rugby Club",
    "date": "2026-12-07",
-   "time": "20:23",
+   "time": "20:22",
    "desc": "Le magazine met à l'honneur le Top 14 dont les rencontres sont proposées en exclusivité et en intégralité sur les chaînes Canal+. L'émission",
    "chaine": [
     "Canal+ Sport"
@@ -496,6 +320,114 @@
    "date": "2026-12-07",
    "time": "22:44",
    "desc": "Le Canal Rugby Club, l'émission référence du rugby encadre le grand match en prime avec un avant match complet et un debrief. L'ensemble des",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Toulouse / Racing 92",
+   "date": "2026-12-08",
+   "time": "07:03",
+   "desc": "Un match a priori déséquilibré entre le leader toulousain et le Racing 92, qui occupait le 11e rang après neuf journées avec seulement trois",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Pau / Stade Français Paris",
+   "date": "2026-12-08",
+   "time": "08:46",
+   "desc": "Invaincus sur leur pelouse, les Palois veulent faire du Stade du Hameau une forteresse pour consolider leur place directement qualificative ",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Canal Rugby Club",
+   "date": "2026-12-08",
+   "time": "10:30",
+   "desc": "Le magazine met à l'honneur le Top 14 dont les rencontres sont proposées en exclusivité et en intégralité sur les chaînes Canal+. L'émission",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Toulon / Bordeaux-Bègles",
+   "date": "2026-12-08",
+   "time": "11:02",
+   "desc": "La 11e journée prend fin avec le choc entre le RCT et l'UBB, à Mayol. Les deux clubs occupent le haut du tableau, mais avantage aux Girondin",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Canal Rugby Club le débrief",
+   "date": "2026-12-08",
+   "time": "12:48",
+   "desc": "Le Canal Rugby Club, l'émission référence du rugby encadre le grand match en prime avec un avant match complet et un debrief. L'ensemble des",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Fractionné Rugby",
+   "date": "2026-12-08",
+   "time": "18:03",
+   "desc": "Sport noble par excellence, le rugby figure parmi les disciplines les plus populaires. Garants du fairplay, les joueurs cachent de véritable",
    "chaine": [
     "Canal+ Sport"
    ],
