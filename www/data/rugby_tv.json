@@ -1,62 +1,8 @@
 {
- "generated": "2026-12-06T07:15:07+01:00",
+ "generated": "2026-12-06T19:15:08+01:00",
  "source": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
- "count": 23,
+ "count": 20,
  "programmes": [
-  {
-   "title": "Castres / Lyon",
-   "date": "2026-12-06",
-   "time": "11:40",
-   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Perpignan / ASM Clermont",
-   "date": "2026-12-06",
-   "time": "13:26",
-   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Vannes / Bayonne",
-   "date": "2026-12-06",
-   "time": "15:11",
-   "desc": "Les promus vannetais ont connu un début de saison difficile mais ont redressé la barre lors des dernières journées, avec notamment une victo",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
   {
    "title": "Canal Rugby Club",
    "date": "2026-12-06",
