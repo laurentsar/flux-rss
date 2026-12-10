@@ -1,26 +1,8 @@
 {
- "generated": "2026-12-10T07:15:06+01:00",
+ "generated": "2026-12-10T19:15:09+01:00",
  "source": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
- "count": 49,
+ "count": 48,
  "programmes": [
-  {
-   "title": "Toulon / Bordeaux-Bègles",
-   "date": "2026-12-10",
-   "time": "13:19",
-   "desc": "La 11e journée prend fin avec le choc entre le RCT et l'UBB, à Mayol. Les deux clubs occupent le haut du tableau, mais avantage aux Girondin",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
   {
    "title": "Avant-match Pro D2",
    "date": "2026-12-10",
