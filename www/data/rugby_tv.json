@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-09T19:15:07+01:00",
+ "generated": "2026-12-10T07:15:06+01:00",
  "source": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
- "count": 21,
+ "count": 49,
  "programmes": [
   {
    "title": "Toulon / Bordeaux-Bègles",
    "date": "2026-12-10",
-   "time": "13:22",
+   "time": "13:19",
    "desc": "La 11e journée prend fin avec le choc entre le RCT et l'UBB, à Mayol. Les deux clubs occupent le haut du tableau, mais avantage aux Girondin",
    "chaine": [
     "Canal+ Sport"
@@ -394,6 +394,518 @@
    "tvg": {
     "beIN Sports 1": [
      "beIN.SPORTS.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Agen / Aurillac",
+   "date": "2026-12-12",
+   "time": "09:23",
+   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2026-12-12",
+   "time": "12:00",
+   "desc": "Sévèrement battus par les Bulls lors de la 1re journée de Champions Cup, les Parisiens reçoivent les Anglais de Northampton. Louis Carbonel ",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby magazine Occitanie",
+   "date": "2026-12-12",
+   "time": "12:37",
+   "desc": "Magazine sportif",
+   "chaine": [
+    "France 3 - Languedoc",
+    "France 3 - Midi-Pyrénées"
+   ],
+   "tvg": {
+    "France 3 - Languedoc": [
+     "France.3.-.Languedoc.fr"
+    ],
+    "France 3 - Midi-Pyrénées": [
+     "France.3.-.Midi-Pyrénées.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby magazine Nouvelle Aquitaine",
+   "date": "2026-12-12",
+   "time": "12:37",
+   "desc": "Magazine sportif",
+   "chaine": [
+    "France 3 - Aquitaine"
+   ],
+   "tvg": {
+    "France 3 - Aquitaine": [
+     "France.3.-.Aquitaine.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby magazine Nouvelle Aquitaine",
+   "date": "2026-12-12",
+   "time": "12:40",
+   "desc": "Magazine sportif",
+   "chaine": [
+    "France 3 Nouvelle Aquitaine"
+   ],
+   "tvg": {
+    "France 3 Nouvelle Aquitaine": [
+     "France.3.Nouvelle.Aquitaine.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby Pack",
+   "date": "2026-12-12",
+   "time": "13:30",
+   "desc": "Magazine sportif",
+   "chaine": [
+    "beIN Sports 1"
+   ],
+   "tvg": {
+    "beIN Sports 1": [
+     "beIN.SPORTS.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Challenge Cup",
+   "date": "2026-12-12",
+   "time": "13:54",
+   "desc": "Retransmission d'un match de Challenge Cup de rugby à XV.",
+   "chaine": [
+    "beIN Sports MAX 5"
+   ],
+   "tvg": {
+    "beIN Sports MAX 5": [
+     "beIN.SPORTS.MAX.5.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2026-12-12",
+   "time": "14:00",
+   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "chaine": [
+    "beIN Sports 1"
+   ],
+   "tvg": {
+    "beIN Sports 1": [
+     "beIN.SPORTS.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Provence Rugby / Brive",
+   "date": "2026-12-12",
+   "time": "14:09",
+   "desc": "Dans son duel à distance avec Oyonnax pour la première place, Provence Rugby n'envisage rien d'autre que la victoire ce soir à l'occasion de",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Reichel Espoirs Élite",
+   "date": "2026-12-12",
+   "time": "14:40",
+   "desc": "Rugby",
+   "chaine": [
+    "TV7 Bordeaux"
+   ],
+   "tvg": {
+    "TV7 Bordeaux": [
+     "TV7.Bordeaux.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Colomiers / Montauban",
+   "date": "2026-12-12",
+   "time": "15:54",
+   "desc": "Rétrogradé en Pro D2 après son accession en Top 14 la saison précédente, Montauban reste dans la course pour les phases finales du championn",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby Pack",
+   "date": "2026-12-12",
+   "time": "16:00",
+   "desc": "Magazine sportif",
+   "chaine": [
+    "beIN Sports 1"
+   ],
+   "tvg": {
+    "beIN Sports 1": [
+     "beIN.SPORTS.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2026-12-12",
+   "time": "16:05",
+   "desc": "Le MHR reçoit les Bulls sud-africains au Septeo Stadium de Montpellier, dans le cadre de la 2e journée de la phase de groupes. De retour en ",
+   "chaine": [
+    "France 2"
+   ],
+   "tvg": {
+    "France 2": [
+     "France.2.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2026-12-12",
+   "time": "16:09",
+   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "chaine": [
+    "beIN Sports MAX 5"
+   ],
+   "tvg": {
+    "beIN Sports MAX 5": [
+     "beIN.SPORTS.MAX.5.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2026-12-12",
+   "time": "16:15",
+   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "chaine": [
+    "beIN Sports 1"
+   ],
+   "tvg": {
+    "beIN Sports 1": [
+     "beIN.SPORTS.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Dax / Biarritz",
+   "date": "2026-12-12",
+   "time": "17:37",
+   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby Pack",
+   "date": "2026-12-12",
+   "time": "18:15",
+   "desc": "Magazine sportif",
+   "chaine": [
+    "beIN Sports 1"
+   ],
+   "tvg": {
+    "beIN Sports 1": [
+     "beIN.SPORTS.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Challenge Cup",
+   "date": "2026-12-12",
+   "time": "18:24",
+   "desc": "Retransmission d'un match de Challenge Cup de rugby à XV.",
+   "chaine": [
+    "beIN Sports MAX 5"
+   ],
+   "tvg": {
+    "beIN Sports MAX 5": [
+     "beIN.SPORTS.MAX.5.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2026-12-12",
+   "time": "18:25",
+   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "chaine": [
+    "beIN Sports MAX 9"
+   ],
+   "tvg": {
+    "beIN Sports MAX 9": [
+     "beIN.SPORTS.MAX.9.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2026-12-12",
+   "time": "18:30",
+   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "chaine": [
+    "beIN Sports 1"
+   ],
+   "tvg": {
+    "beIN Sports 1": [
+     "beIN.SPORTS.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Soir de rugby",
+   "date": "2026-12-12",
+   "time": "19:21",
+   "desc": "Tous les résumés des matches de Pro D2 de la soirée, des interviews et des analyses, avec les experts de la chaîne. Plus, avant chaque journ",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby Pack",
+   "date": "2026-12-12",
+   "time": "20:30",
+   "desc": "Magazine sportif",
+   "chaine": [
+    "beIN Sports 1"
+   ],
+   "tvg": {
+    "beIN Sports 1": [
+     "beIN.SPORTS.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Challenge Cup",
+   "date": "2026-12-12",
+   "time": "20:54",
+   "desc": "Retransmission d'un match de Challenge Cup de rugby à XV.",
+   "chaine": [
+    "beIN Sports MAX 5"
+   ],
+   "tvg": {
+    "beIN Sports MAX 5": [
+     "beIN.SPORTS.MAX.5.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2026-12-12",
+   "time": "20:55",
+   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "chaine": [
+    "beIN Sports MAX 6",
+    "beIN Sports MAX 7"
+   ],
+   "tvg": {
+    "beIN Sports MAX 6": [
+     "beIN.SPORTS.MAX.6.fr"
+    ],
+    "beIN Sports MAX 7": [
+     "beIN.SPORTS.MAX.7.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Challenge Cup",
+   "date": "2026-12-12",
+   "time": "21:00",
+   "desc": "Après sa victoire à Edimbourg lors de la 1re journée, Toulon reçoit Black Lion, pour le compte de la 2e journée. Melvyn Jaminet et ses coéqu",
+   "chaine": [
+    "beIN Sports 1"
+   ],
+   "tvg": {
+    "beIN Sports 1": [
+     "beIN.SPORTS.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Afrique du Sud : Le rugby dans la peau",
+   "date": "2026-12-12",
+   "time": "23:00",
+   "desc": "Coup de projecteur sur l'histoire et le développement du rugby en Afrique du Sud, une nation qui porte haut ses couleurs sur les terrains du",
+   "chaine": [
+    "beIN Sports 1"
+   ],
+   "tvg": {
+    "beIN Sports 1": [
+     "beIN.SPORTS.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Vannes / Edimbourg",
+   "date": "2026-12-13",
+   "time": "13:35",
+   "desc": "En Direct.",
+   "chaine": [
+    "France 3"
+   ],
+   "tvg": {
+    "France 3": [
+     "France.3.fr"
     ]
    },
    "cats": [
