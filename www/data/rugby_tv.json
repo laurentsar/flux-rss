@@ -1,62 +1,8 @@
 {
- "generated": "2026-12-11T07:15:06+01:00",
+ "generated": "2026-12-11T19:15:06+01:00",
  "source": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
- "count": 64,
+ "count": 61,
  "programmes": [
-  {
-   "title": "Provence Rugby / Brive",
-   "date": "2026-12-11",
-   "time": "09:14",
-   "desc": "Dans son duel à distance avec Oyonnax pour la première place, Provence Rugby n'envisage rien d'autre que la victoire ce soir à l'occasion de",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Les meilleurs moments",
-   "date": "2026-12-11",
-   "time": "15:01",
-   "desc": "La tournée de rugby néo-zélandaise en Afrique du Sud, présentée comme \"la plus grande rivalité du rugby\", est une tournée internationale pro",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Provence Rugby / Brive",
-   "date": "2026-12-11",
-   "time": "17:03",
-   "desc": "Dans son duel à distance avec Oyonnax pour la première place, Provence Rugby n'envisage rien d'autre que la victoire ce soir à l'occasion de",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
   {
    "title": "Soir de rugby avant-match",
    "date": "2026-12-11",
