@@ -1,66 +1,12 @@
 {
- "generated": "2026-12-10T19:15:09+01:00",
+ "generated": "2026-12-11T07:15:06+01:00",
  "source": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
- "count": 48,
+ "count": 64,
  "programmes": [
-  {
-   "title": "Avant-match Pro D2",
-   "date": "2026-12-10",
-   "time": "20:50",
-   "desc": "Les ultimes informations avant le match de Pro D2, les compositions des équipes et les enjeux de la rencontre.",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Provence Rugby / Brive",
-   "date": "2026-12-10",
-   "time": "21:00",
-   "desc": "Dans son duel à distance avec Oyonnax pour la première place, Provence Rugby n'envisage rien d'autre que la victoire ce soir à l'occasion de",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Après-match Pro D2",
-   "date": "2026-12-10",
-   "time": "22:51",
-   "desc": "Suite à la rencontre de Pro D2, le magazine passe en revue les dernières actualités, les réactions des joueurs et des coachs et propose les ",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
   {
    "title": "Provence Rugby / Brive",
    "date": "2026-12-11",
-   "time": "08:57",
+   "time": "09:14",
    "desc": "Dans son duel à distance avec Oyonnax pour la première place, Provence Rugby n'envisage rien d'autre que la victoire ce soir à l'occasion de",
    "chaine": [
     "Canal+ Sport"
@@ -176,7 +122,7 @@
   {
    "title": "Nice / Oyonnax",
    "date": "2026-12-11",
-   "time": "19:25",
+   "time": "19:30",
    "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
    "chaine": [
     "Canal+ Live 4"
@@ -194,7 +140,7 @@
   {
    "title": "Soyaux-Angoulême / Béziers",
    "date": "2026-12-11",
-   "time": "19:25",
+   "time": "19:30",
    "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
    "chaine": [
     "Canal+ Live 5"
@@ -212,7 +158,7 @@
   {
    "title": "Valence-Romans / Narbonne",
    "date": "2026-12-11",
-   "time": "19:25",
+   "time": "19:30",
    "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
    "chaine": [
     "Canal+ Live 6"
@@ -386,7 +332,7 @@
   {
    "title": "Agen / Aurillac",
    "date": "2026-12-12",
-   "time": "09:23",
+   "time": "09:21",
    "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
    "chaine": [
     "Canal+ Sport"
@@ -588,7 +534,7 @@
   {
    "title": "Colomiers / Montauban",
    "date": "2026-12-12",
-   "time": "15:54",
+   "time": "15:53",
    "desc": "Rétrogradé en Pro D2 après son accession en Top 14 la saison précédente, Montauban reste dans la course pour les phases finales du championn",
    "chaine": [
     "Canal+ Sport"
@@ -678,7 +624,7 @@
   {
    "title": "Dax / Biarritz",
    "date": "2026-12-12",
-   "time": "17:37",
+   "time": "17:36",
    "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
    "chaine": [
     "Canal+ Sport"
@@ -878,6 +824,188 @@
    "approx": false
   },
   {
+   "title": "Rugby : Champions Cup",
+   "date": "2026-12-13",
+   "time": "10:00",
+   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2026-12-13",
+   "time": "12:00",
+   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Journée 2 : RC Vannes vs Edinburgh Rugby",
+   "date": "2026-12-13",
+   "time": "12:35",
+   "desc": "Le RC Vannes reçoit Edimbourg au Stade de la Rabine, pour le compte de la 2e journée de la poule 3 de la Challenge Cup. Lors de l'ouverture ",
+   "chaine": [
+    "France 3"
+   ],
+   "tvg": {
+    "France 3": [
+     "France.3..fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Soyaux-Angoulême / Béziers",
+   "date": "2026-12-13",
+   "time": "12:36",
+   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Challenge Cup",
+   "date": "2026-12-13",
+   "time": "13:35",
+   "desc": "Le RC Vannes reçoit Edimbourg au Stade de la Rabine, pour le compte de la 2e journée de la poule 3 de la Challenge Cup. Lors de l'ouverture ",
+   "chaine": [
+    "France 3",
+    "France 3 - Alpes",
+    "France 3 - Alsace",
+    "France 3 - Aquitaine",
+    "France 3 - Auvergne",
+    "France 3 - Basse-Normandie",
+    "France 3 - Bourgogne",
+    "France 3 - Bretagne",
+    "France 3 - Centre",
+    "France 3 - Champagne-Ardenne",
+    "France 3 - Côte d'Azur",
+    "France 3 - Franche-Comté",
+    "France 3 - Haute-Normandie",
+    "France 3 - Languedoc",
+    "France 3 - Limousin",
+    "France 3 - Lorraine",
+    "France 3 - Midi-Pyrénées",
+    "France 3 - Nord Pas-de-Calais",
+    "France 3 - Paris Ile-de-France",
+    "France 3 - Pays de Loire",
+    "France 3 - Picardie",
+    "France 3 - Poitou-Charentes",
+    "France 3 - Provence Alpes",
+    "France 3 - Rhône-Alpes"
+   ],
+   "tvg": {
+    "France 3": [
+     "France.3.fr"
+    ],
+    "France 3 - Alpes": [
+     "France.3.-.Alpes.fr"
+    ],
+    "France 3 - Alsace": [
+     "France.3.-.Alsace.fr"
+    ],
+    "France 3 - Aquitaine": [
+     "France.3.-.Aquitaine.fr"
+    ],
+    "France 3 - Auvergne": [
+     "France.3.-.Auvergne.fr"
+    ],
+    "France 3 - Basse-Normandie": [
+     "France.3.-.Basse-Normandie.fr"
+    ],
+    "France 3 - Bourgogne": [
+     "France.3.-.Bourgogne.fr"
+    ],
+    "France 3 - Bretagne": [
+     "France.3.-.Bretagne.fr"
+    ],
+    "France 3 - Centre": [
+     "France.3.-.Centre.fr"
+    ],
+    "France 3 - Champagne-Ardenne": [
+     "France.3.-.Champagne-Ardenne.fr"
+    ],
+    "France 3 - Côte d'Azur": [
+     "France.3.-.Côte.d'Azur.fr"
+    ],
+    "France 3 - Franche-Comté": [
+     "France.3.-.Franche-Comté.fr"
+    ],
+    "France 3 - Haute-Normandie": [
+     "France.3.-.Haute-Normandie.fr"
+    ],
+    "France 3 - Languedoc": [
+     "France.3.-.Languedoc.fr"
+    ],
+    "France 3 - Limousin": [
+     "France.3.-.Limousin.fr"
+    ],
+    "France 3 - Lorraine": [
+     "France.3.-.Lorraine.fr"
+    ],
+    "France 3 - Midi-Pyrénées": [
+     "France.3.-.Midi-Pyrénées.fr"
+    ],
+    "France 3 - Nord Pas-de-Calais": [
+     "France.3.-.Nord.Pas-de-Calais.fr"
+    ],
+    "France 3 - Paris Ile-de-France": [
+     "France.3.-.Paris.Ile-de-France.fr"
+    ],
+    "France 3 - Pays de Loire": [
+     "France.3.-.Pays.de.Loire.fr"
+    ],
+    "France 3 - Picardie": [
+     "France.3.-.Picardie.fr"
+    ],
+    "France 3 - Poitou-Charentes": [
+     "France.3.-.Poitou-Charentes.fr"
+    ],
+    "France 3 - Provence Alpes": [
+     "France.3.-.Provence.Alpes.fr"
+    ],
+    "France 3 - Rhône-Alpes": [
+     "France.3.-.Rhône-Alpes.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
    "title": "Vannes / Edimbourg",
    "date": "2026-12-13",
    "time": "13:35",
@@ -888,6 +1016,258 @@
    "tvg": {
     "France 3": [
      "France.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2026-12-13",
+   "time": "13:54",
+   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "chaine": [
+    "beIN Sports MAX 5"
+   ],
+   "tvg": {
+    "beIN Sports MAX 5": [
+     "beIN.SPORTS.MAX.5.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Challenge Cup",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "desc": "Retransmission d'un match de Challenge Cup de rugby à XV.",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Grenoble / Nevers",
+   "date": "2026-12-13",
+   "time": "14:18",
+   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Fédérale 1",
+   "date": "2026-12-13",
+   "time": "15:15",
+   "desc": "L'AS Monaco rugby poursuit sa campagne en Fédérale 1 face à Agde. Les Monégasques retrouvent leur public pour un nouveau combat à domicile. ",
+   "chaine": [
+    "TVMonaco"
+   ],
+   "tvg": {
+    "TVMonaco": [
+     "TVMonaco.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Monaco - Agde",
+   "date": "2026-12-13",
+   "time": "15:15",
+   "desc": "L'AS Monaco rugby poursuit sa campagne en Fédérale 1 face à Agde. Les Monégasques retrouvent leur public pour un nouveau combat à domicile. ",
+   "chaine": [
+    "TV MONACO"
+   ],
+   "tvg": {
+    "TV MONACO": [
+     "TV.MONACO.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby Pack",
+   "date": "2026-12-13",
+   "time": "15:30",
+   "desc": "Magazine sportif",
+   "chaine": [
+    "beIN Sports 1"
+   ],
+   "tvg": {
+    "beIN Sports 1": [
+     "beIN.SPORTS.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Challenge Cup",
+   "date": "2026-12-13",
+   "time": "16:00",
+   "desc": "Retransmission d'un match de Challenge Cup de rugby à XV.",
+   "chaine": [
+    "beIN Sports 2"
+   ],
+   "tvg": {
+    "beIN Sports 2": [
+     "beIN.SPORTS.2.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Nice / Oyonnax",
+   "date": "2026-12-13",
+   "time": "16:02",
+   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2026-12-13",
+   "time": "16:05",
+   "desc": "L'Union Bordeaux-Bègles reçoit les Sud-Africains des DHL Stormers, au Stade Chaban-Delmas, pour le compte de la 2e journée de la phase de po",
+   "chaine": [
+    "France 2"
+   ],
+   "tvg": {
+    "France 2": [
+     "France.2.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2026-12-13",
+   "time": "16:15",
+   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "chaine": [
+    "beIN Sports 1"
+   ],
+   "tvg": {
+    "beIN Sports 1": [
+     "beIN.SPORTS.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Reichel Espoirs Élite",
+   "date": "2026-12-13",
+   "time": "17:00",
+   "desc": "Rugby",
+   "chaine": [
+    "TV7 Bordeaux"
+   ],
+   "tvg": {
+    "TV7 Bordeaux": [
+     "TV7.Bordeaux.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby Pack",
+   "date": "2026-12-13",
+   "time": "18:15",
+   "desc": "Magazine sportif",
+   "chaine": [
+    "beIN Sports 1"
+   ],
+   "tvg": {
+    "beIN Sports 1": [
+     "beIN.SPORTS.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2026-12-13",
+   "time": "18:15",
+   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "chaine": [
+    "beIN Sports 2"
+   ],
+   "tvg": {
+    "beIN Sports 2": [
+     "beIN.SPORTS.2.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Les meilleurs moments",
+   "date": "2026-12-13",
+   "time": "21:59",
+   "desc": "La tournée de rugby néo-zélandaise en Afrique du Sud, présentée comme \"la plus grande rivalité du rugby\", est une tournée internationale pro",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
     ]
    },
    "cats": [
