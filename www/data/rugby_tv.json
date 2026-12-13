@@ -1,215 +1,13 @@
 {
- "generated": "2026-12-12T19:15:34+01:00",
+ "generated": "2026-12-13T07:15:09+01:00",
  "source": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
- "count": 45,
+ "count": 40,
  "programmes": [
-  {
-   "title": "Dax / Biarritz",
-   "date": "2026-12-12",
-   "time": "17:37",
-   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Rugby Pack",
-   "date": "2026-12-12",
-   "time": "18:15",
-   "desc": "Magazine sportif",
-   "chaine": [
-    "beIN Sports 1"
-   ],
-   "tvg": {
-    "beIN Sports 1": [
-     "beIN.SPORTS.1.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Rugby : Challenge Cup",
-   "date": "2026-12-12",
-   "time": "18:24",
-   "desc": "Retransmission d'un match de Challenge Cup de rugby à XV.",
-   "chaine": [
-    "beIN Sports MAX 5"
-   ],
-   "tvg": {
-    "beIN Sports MAX 5": [
-     "beIN.SPORTS.MAX.5.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Rugby : Champions Cup",
-   "date": "2026-12-12",
-   "time": "18:25",
-   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
-   "chaine": [
-    "beIN Sports MAX 9"
-   ],
-   "tvg": {
-    "beIN Sports MAX 9": [
-     "beIN.SPORTS.MAX.9.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Rugby : Champions Cup",
-   "date": "2026-12-12",
-   "time": "18:30",
-   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
-   "chaine": [
-    "beIN Sports 1"
-   ],
-   "tvg": {
-    "beIN Sports 1": [
-     "beIN.SPORTS.1.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Soir de rugby",
-   "date": "2026-12-12",
-   "time": "19:22",
-   "desc": "Tous les résumés des matches de Pro D2 de la soirée, des interviews et des analyses, avec les experts de la chaîne. Plus, avant chaque journ",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Rugby Pack",
-   "date": "2026-12-12",
-   "time": "20:30",
-   "desc": "Magazine sportif",
-   "chaine": [
-    "beIN Sports 1"
-   ],
-   "tvg": {
-    "beIN Sports 1": [
-     "beIN.SPORTS.1.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Rugby : Challenge Cup",
-   "date": "2026-12-12",
-   "time": "20:54",
-   "desc": "Retransmission d'un match de Challenge Cup de rugby à XV.",
-   "chaine": [
-    "beIN Sports MAX 5"
-   ],
-   "tvg": {
-    "beIN Sports MAX 5": [
-     "beIN.SPORTS.MAX.5.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Rugby : Champions Cup",
-   "date": "2026-12-12",
-   "time": "20:55",
-   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
-   "chaine": [
-    "beIN Sports MAX 6",
-    "beIN Sports MAX 7"
-   ],
-   "tvg": {
-    "beIN Sports MAX 6": [
-     "beIN.SPORTS.MAX.6.fr"
-    ],
-    "beIN Sports MAX 7": [
-     "beIN.SPORTS.MAX.7.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Rugby : Challenge Cup",
-   "date": "2026-12-12",
-   "time": "21:00",
-   "desc": "Après sa victoire à Edimbourg lors de la 1re journée, Toulon reçoit Black Lion, pour le compte de la 2e journée. Melvyn Jaminet et ses coéqu",
-   "chaine": [
-    "beIN Sports 1"
-   ],
-   "tvg": {
-    "beIN Sports 1": [
-     "beIN.SPORTS.1.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Afrique du Sud : Le rugby dans la peau",
-   "date": "2026-12-12",
-   "time": "23:00",
-   "desc": "Coup de projecteur sur l'histoire et le développement du rugby en Afrique du Sud, une nation qui porte haut ses couleurs sur les terrains du",
-   "chaine": [
-    "beIN Sports 1"
-   ],
-   "tvg": {
-    "beIN Sports 1": [
-     "beIN.SPORTS.1.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
   {
    "title": "Rugby : Champions Cup",
    "date": "2026-12-13",
    "time": "10:00",
-   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "desc": "Les Saracens reçoivent le Stade Rochelais, au StoneX Stadium de Londres, pour le compte de la 2e journée du groupe 2 de la Champions Cup. Ba",
    "chaine": [
     "beIN Sports 3"
    ],
@@ -227,7 +25,7 @@
    "title": "Rugby : Champions Cup",
    "date": "2026-12-13",
    "time": "12:00",
-   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "desc": "Le Stade Toulousain affronte les Lions, à l'Ellis Park Stadium de Johannesburg, à l'occasion de la 2e journée du groupe 2 de la Champions Cu",
    "chaine": [
     "beIN Sports 3"
    ],
@@ -391,7 +189,7 @@
    "title": "Vannes / Edimbourg",
    "date": "2026-12-13",
    "time": "13:35",
-   "desc": "En Direct.",
+   "desc": "Rugby",
    "chaine": [
     "France 3"
    ],
@@ -571,7 +369,7 @@
    "title": "Rugby : Champions Cup",
    "date": "2026-12-13",
    "time": "16:15",
-   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "desc": "L'Union Bordeaux-Bègles, double championne d'Europe en titre, reçoit les DHL Stormers, au stade Chaban-Delmas, pour la 2e journée de Champio",
    "chaine": [
     "beIN Sports 1"
    ],
@@ -625,13 +423,17 @@
    "title": "Rugby : Champions Cup",
    "date": "2026-12-13",
    "time": "18:15",
-   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "desc": "Le Racing 92 reçoit Gloucester, à la Plenitude Arena de Nanterre, pour une affiche européenne inédite comptant pour la 2e journée de la Cham",
    "chaine": [
-    "beIN Sports MAX 8"
+    "beIN Sports MAX 8",
+    "beIN Sports MAX 9"
    ],
    "tvg": {
     "beIN Sports MAX 8": [
      "beIN.SPORTS.MAX.8.fr"
+    ],
+    "beIN Sports MAX 9": [
+     "beIN.SPORTS.MAX.9.fr"
     ]
    },
    "cats": [
@@ -661,7 +463,7 @@
    "title": "Rugby : Champions Cup",
    "date": "2026-12-13",
    "time": "22:15",
-   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "desc": "L'Union Bordeaux-Bègles, double championne d'Europe en titre, reçoit les DHL Stormers, au stade Chaban-Delmas, pour la 2e journée de Champio",
    "chaine": [
     "beIN Sports 3"
    ],
@@ -679,7 +481,7 @@
    "title": "Rugby : Champions Cup",
    "date": "2026-12-14",
    "time": "06:00",
-   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "desc": "Les Saracens reçoivent le Stade Rochelais, au StoneX Stadium de Londres, pour le compte de la 2e journée du groupe 2 de la Champions Cup. Ba",
    "chaine": [
     "beIN Sports 1"
    ],
@@ -697,7 +499,7 @@
    "title": "Rugby : Champions Cup",
    "date": "2026-12-14",
    "time": "08:00",
-   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "desc": "L'Union Bordeaux-Bègles, double championne d'Europe en titre, reçoit les DHL Stormers, au stade Chaban-Delmas, pour la 2e journée de Champio",
    "chaine": [
     "beIN Sports 1"
    ],
@@ -769,7 +571,7 @@
    "title": "Rugby : Champions Cup",
    "date": "2026-12-14",
    "time": "12:00",
-   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "desc": "L'Union Bordeaux-Bègles, double championne d'Europe en titre, reçoit les DHL Stormers, au stade Chaban-Delmas, pour la 2e journée de Champio",
    "chaine": [
     "beIN Sports 3"
    ],
@@ -877,7 +679,7 @@
    "title": "Rugby : Champions Cup",
    "date": "2026-12-14",
    "time": "22:00",
-   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "desc": "Le Stade Toulousain affronte les Lions, à l'Ellis Park Stadium de Johannesburg, à l'occasion de la 2e journée du groupe 2 de la Champions Cu",
    "chaine": [
     "beIN Sports 3"
    ],
@@ -895,13 +697,121 @@
    "title": "Rugby : Champions Cup",
    "date": "2026-12-15",
    "time": "00:00",
-   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "desc": "Le Racing 92 reçoit Gloucester, à la Plenitude Arena de Nanterre, pour une affiche européenne inédite comptant pour la 2e journée de la Cham",
    "chaine": [
     "beIN Sports 3"
    ],
    "tvg": {
     "beIN Sports 3": [
      "beIN.SPORTS.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Pro D2",
+   "date": "2026-12-15",
+   "time": "07:24",
+   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Pro D2",
+   "date": "2026-12-15",
+   "time": "09:06",
+   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Pro D2",
+   "date": "2026-12-15",
+   "time": "10:48",
+   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Pro D2",
+   "date": "2026-12-15",
+   "time": "18:51",
+   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Fractionné Rugby",
+   "date": "2026-12-15",
+   "time": "20:38",
+   "desc": "Sport noble par excellence, le rugby figure parmi les disciplines les plus populaires. Garants du fairplay, les joueurs cachent de véritable",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Pro D2",
+   "date": "2026-12-15",
+   "time": "22:21",
+   "desc": "La 14e journée de Pro D2 se disputait ce week-end, avec la suite du duel à distance pour la première place de Pro D2 entre Oyonnax et Proven",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
     ]
    },
    "cats": [
