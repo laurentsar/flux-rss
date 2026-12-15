@@ -1,30 +1,12 @@
 {
- "generated": "2026-12-14T19:15:05+01:00",
+ "generated": "2026-12-15T07:15:14+01:00",
  "source": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
- "count": 16,
+ "count": 20,
  "programmes": [
   {
-   "title": "Provence Rugby / Brive",
-   "date": "2026-12-14",
-   "time": "18:44",
-   "desc": "Dans son duel à distance avec Oyonnax pour la première place, Provence Rugby n'envisage rien d'autre que la victoire ce soir à l'occasion de",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
    "title": "Nice / Oyonnax",
-   "date": "2026-12-14",
-   "time": "21:00",
+   "date": "2026-12-15",
+   "time": "07:21",
    "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
    "chaine": [
     "Canal+ Sport"
@@ -40,45 +22,9 @@
    "approx": false
   },
   {
-   "title": "Rugby : Champions Cup",
-   "date": "2026-12-14",
-   "time": "22:00",
-   "desc": "Le Stade Toulousain affronte les Lions, à l'Ellis Park Stadium de Johannesburg, à l'occasion de la 2e journée du groupe 2 de la Champions Cu",
-   "chaine": [
-    "beIN Sports 3"
-   ],
-   "tvg": {
-    "beIN Sports 3": [
-     "beIN.SPORTS.3.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Rugby : Champions Cup",
+   "title": "Dax / Biarritz",
    "date": "2026-12-15",
-   "time": "00:00",
-   "desc": "Le Racing 92 reçoit Gloucester, à la Plenitude Arena de Nanterre, pour une affiche européenne inédite comptant pour la 2e journée de la Cham",
-   "chaine": [
-    "beIN Sports 3"
-   ],
-   "tvg": {
-    "beIN Sports 3": [
-     "beIN.SPORTS.3.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Rugby : Pro D2",
-   "date": "2026-12-15",
-   "time": "07:24",
+   "time": "09:01",
    "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
    "chaine": [
     "Canal+ Sport"
@@ -94,9 +40,9 @@
    "approx": false
   },
   {
-   "title": "Rugby : Pro D2",
+   "title": "Agen / Aurillac",
    "date": "2026-12-15",
-   "time": "09:06",
+   "time": "10:42",
    "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
    "chaine": [
     "Canal+ Sport"
@@ -112,28 +58,10 @@
    "approx": false
   },
   {
-   "title": "Rugby : Pro D2",
+   "title": "Colomiers / Montauban",
    "date": "2026-12-15",
-   "time": "10:48",
-   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Rugby : Pro D2",
-   "date": "2026-12-15",
-   "time": "18:51",
-   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "time": "18:53",
+   "desc": "Rétrogradé en Pro D2 après son accession en Top 14 la saison précédente, Montauban reste dans la course pour les phases finales du championn",
    "chaine": [
     "Canal+ Sport"
    ],
@@ -150,26 +78,8 @@
   {
    "title": "Fractionné Rugby",
    "date": "2026-12-15",
-   "time": "20:38",
+   "time": "20:37",
    "desc": "Sport noble par excellence, le rugby figure parmi les disciplines les plus populaires. Garants du fairplay, les joueurs cachent de véritable",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Rugby : Pro D2",
-   "date": "2026-12-15",
-   "time": "22:21",
-   "desc": "La 14e journée de Pro D2 se disputait ce week-end, avec la suite du duel à distance pour la première place de Pro D2 entre Oyonnax et Proven",
    "chaine": [
     "Canal+ Sport"
    ],
@@ -223,7 +133,7 @@
    "title": "Rugby : Champions Cup",
    "date": "2026-12-16",
    "time": "09:30",
-   "desc": "Le Stade Toulousain affronte les Lions, à l'Ellis Park Stadium de Johannesburg, à l'occasion de la 2e journée du groupe 2 de la Champions Cu",
+   "desc": "Les Saracens reçoivent le Stade Rochelais, au StoneX Stadium de Londres, pour le compte de la 2e journée du groupe 2 de la Champions Cup. Ba",
    "chaine": [
     "beIN Sports 3"
    ],
@@ -278,6 +188,168 @@
    "date": "2026-12-16",
    "time": "16:51",
    "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2026-12-17",
+   "time": "12:00",
+   "desc": "Les Saracens reçoivent le Stade Rochelais, au StoneX Stadium de Londres, pour le compte de la 2e journée du groupe 2 de la Champions Cup. Ba",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Pro D2",
+   "date": "2026-12-17",
+   "time": "13:38",
+   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Fractionné Rugby",
+   "date": "2026-12-17",
+   "time": "15:20",
+   "desc": "Sport noble par excellence, le rugby figure parmi les disciplines les plus populaires. Garants du fairplay, les joueurs cachent de véritable",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Dax / Biarritz",
+   "date": "2026-12-17",
+   "time": "18:26",
+   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Soir de rugby",
+   "date": "2026-12-17",
+   "time": "20:09",
+   "desc": "Tous les résumés des matches de Pro D2 de la soirée, des interviews et des analyses, avec les experts de la chaîne. Plus, avant chaque journ",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Avant-match Pro D2",
+   "date": "2026-12-17",
+   "time": "20:50",
+   "desc": "Les ultimes informations avant le match de Pro D2, les compositions des équipes et les enjeux de la rencontre.",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Dax / Grenoble",
+   "date": "2026-12-17",
+   "time": "21:00",
+   "desc": "Vainqueur de Nevers (36-16) lors de la 14e journée, Grenoble s'était solidement installé au troisième rang derrière Oyonnax et Provence Rugb",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2026-12-17",
+   "time": "22:30",
+   "desc": "Le Stade Toulousain affronte les Lions, à l'Ellis Park Stadium de Johannesburg, à l'occasion de la 2e journée du groupe 2 de la Champions Cu",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Après-match Pro D2",
+   "date": "2026-12-17",
+   "time": "22:51",
+   "desc": "Suite à la rencontre de Pro D2, le magazine passe en revue les dernières actualités, les réactions des joueurs et des coachs et propose les ",
    "chaine": [
     "Canal+ Sport"
    ],
