@@ -1,48 +1,12 @@
 {
- "generated": "2026-12-15T19:15:36+01:00",
+ "generated": "2026-12-16T07:15:10+01:00",
  "source": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
- "count": 17,
+ "count": 31,
  "programmes": [
-  {
-   "title": "Colomiers / Montauban",
-   "date": "2026-12-15",
-   "time": "18:53",
-   "desc": "Rétrogradé en Pro D2 après son accession en Top 14 la saison précédente, Montauban reste dans la course pour les phases finales du championn",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Fractionné Rugby",
-   "date": "2026-12-15",
-   "time": "20:37",
-   "desc": "Sport noble par excellence, le rugby figure parmi les disciplines les plus populaires. Garants du fairplay, les joueurs cachent de véritable",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
   {
    "title": "Les meilleurs moments",
    "date": "2026-12-16",
-   "time": "07:26",
+   "time": "07:03",
    "desc": "La tournée de rugby néo-zélandaise en Afrique du Sud, présentée comme \"la plus grande rivalité du rugby\", est une tournée internationale pro",
    "chaine": [
     "Canal+ Sport"
@@ -58,10 +22,10 @@
    "approx": false
   },
   {
-   "title": "Rugby : Pro D2",
+   "title": "Provence Rugby / Brive",
    "date": "2026-12-16",
-   "time": "09:29",
-   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "time": "09:06",
+   "desc": "Dans son duel à distance avec Oyonnax pour la première place, Provence Rugby n'envisage rien d'autre que la victoire ce soir à l'occasion de",
    "chaine": [
     "Canal+ Sport"
    ],
@@ -94,9 +58,9 @@
    "approx": false
   },
   {
-   "title": "Rugby : Pro D2",
+   "title": "Grenoble / Nevers",
    "date": "2026-12-16",
-   "time": "11:12",
+   "time": "10:47",
    "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
    "chaine": [
     "Canal+ Sport"
@@ -130,9 +94,9 @@
    "approx": false
   },
   {
-   "title": "Rugby : Pro D2",
+   "title": "Nice / Oyonnax",
    "date": "2026-12-16",
-   "time": "16:51",
+   "time": "16:32",
    "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
    "chaine": [
     "Canal+ Sport"
@@ -296,6 +260,306 @@
    "date": "2026-12-17",
    "time": "22:51",
    "desc": "Suite à la rencontre de Pro D2, le magazine passe en revue les dernières actualités, les réactions des joueurs et des coachs et propose les ",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Dax / Grenoble",
+   "date": "2026-12-18",
+   "time": "07:27",
+   "desc": "Vainqueur de Nevers (36-16) lors de la 14e journée, Grenoble s'était solidement installé au troisième rang derrière Oyonnax et Provence Rugb",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2026-12-18",
+   "time": "08:00",
+   "desc": "L'Union Bordeaux-Bègles, double championne d'Europe en titre, reçoit les DHL Stormers, au stade Chaban-Delmas, pour la 2e journée de Champio",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Les meilleurs moments",
+   "date": "2026-12-18",
+   "time": "10:56",
+   "desc": "La tournée de rugby néo-zélandaise en Afrique du Sud, présentée comme \"la plus grande rivalité du rugby\", est une tournée internationale pro",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Dax / Grenoble",
+   "date": "2026-12-18",
+   "time": "17:05",
+   "desc": "Vainqueur de Nevers (36-16) lors de la 14e journée, Grenoble s'était solidement installé au troisième rang derrière Oyonnax et Provence Rugb",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Soir de rugby avant-match",
+   "date": "2026-12-18",
+   "time": "18:50",
+   "desc": "\"Soir de rugby avant-match\" présente les dernières informations de la rencontre de rugby à venir, avec les compositions des équipes et l'amb",
+   "chaine": [
+    "Canal+ Live 1",
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
+    ],
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Nevers / Provence Rugby",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "chaine": [
+    "Canal+ Live 1",
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
+    ],
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Oyonnax / Colomiers",
+   "date": "2026-12-18",
+   "time": "19:25",
+   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "chaine": [
+    "Canal+ Live 3"
+   ],
+   "tvg": {
+    "Canal+ Live 3": [
+     "CANAL+LIVE.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Aurillac / Narbonne",
+   "date": "2026-12-18",
+   "time": "19:25",
+   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "chaine": [
+    "Canal+ Live 4"
+   ],
+   "tvg": {
+    "Canal+ Live 4": [
+     "CANAL+LIVE.4.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Montauban / Nice",
+   "date": "2026-12-18",
+   "time": "19:25",
+   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "chaine": [
+    "Canal+ Live 5"
+   ],
+   "tvg": {
+    "Canal+ Live 5": [
+     "CANAL+LIVE.5.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Valence-Romans / Agen",
+   "date": "2026-12-18",
+   "time": "19:25",
+   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "chaine": [
+    "Canal+ Live 6"
+   ],
+   "tvg": {
+    "Canal+ Live 6": [
+     "CANAL+LIVE.6.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Soir de rugby avant-match",
+   "date": "2026-12-18",
+   "time": "20:50",
+   "desc": "\"Soir de rugby avant-match\" présente les dernières informations de la rencontre de rugby à venir, avec les compositions des équipes et l'amb",
+   "chaine": [
+    "Canal+ Live 1"
+   ],
+   "tvg": {
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Soir de rugby avant-match",
+   "date": "2026-12-18",
+   "time": "20:51",
+   "desc": "\"Soir de rugby avant-match\" présente les dernières informations de la rencontre de rugby à venir, avec les compositions des équipes et l'amb",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Béziers / Biarritz",
+   "date": "2026-12-18",
+   "time": "20:55",
+   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "chaine": [
+    "Canal+ Live 2"
+   ],
+   "tvg": {
+    "Canal+ Live 2": [
+     "CANAL+LIVE.2.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Brive / Soyaux-Angoulême",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "desc": "Brive accueille Soyaux-Angoulême avec la ferme intention de faire la loi à domicile, pour la dernière journée de la phase aller du championn",
+   "chaine": [
+    "Canal+ Live 1",
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
+    ],
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Soir de rugby",
+   "date": "2026-12-18",
+   "time": "22:50",
+   "desc": "Tous les résumés des matches de Pro D2 de la soirée, des interviews et des analyses, avec les experts de la chaîne. Plus, avant chaque journ",
+   "chaine": [
+    "Canal+ Live 1"
+   ],
+   "tvg": {
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Soir de rugby",
+   "date": "2026-12-18",
+   "time": "22:51",
+   "desc": "Tous les résumés des matches de Pro D2 de la soirée, des interviews et des analyses, avec les experts de la chaîne. Plus, avant chaque journ",
    "chaine": [
     "Canal+ Sport"
    ],
