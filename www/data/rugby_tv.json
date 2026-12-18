@@ -1,80 +1,8 @@
 {
- "generated": "2026-12-18T07:15:09+01:00",
+ "generated": "2026-12-18T19:15:29+01:00",
  "source": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
- "count": 56,
+ "count": 52,
  "programmes": [
-  {
-   "title": "Dax / Grenoble",
-   "date": "2026-12-18",
-   "time": "07:24",
-   "desc": "Vainqueur de Nevers (36-16) lors de la 14e journée, Grenoble s'était solidement installé au troisième rang derrière Oyonnax et Provence Rugb",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Rugby : Champions Cup",
-   "date": "2026-12-18",
-   "time": "08:00",
-   "desc": "L'Union Bordeaux-Bègles, double championne d'Europe en titre, reçoit les DHL Stormers, au stade Chaban-Delmas, pour la 2e journée de Champio",
-   "chaine": [
-    "beIN Sports 3"
-   ],
-   "tvg": {
-    "beIN Sports 3": [
-     "beIN.SPORTS.3.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Les meilleurs moments",
-   "date": "2026-12-18",
-   "time": "10:52",
-   "desc": "La tournée de rugby néo-zélandaise en Afrique du Sud, présentée comme \"la plus grande rivalité du rugby\", est une tournée internationale pro",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Dax / Grenoble",
-   "date": "2026-12-18",
-   "time": "17:03",
-   "desc": "Vainqueur de Nevers (36-16) lors de la 14e journée, Grenoble s'était solidement installé au troisième rang derrière Oyonnax et Provence Rugb",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
   {
    "title": "Soir de rugby avant-match",
    "date": "2026-12-18",
