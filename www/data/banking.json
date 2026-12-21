@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T04:14:55+01:00",
+  "generated": "2026-12-21T17:40:18+01:00",
   "livrets": [
     {
       "nom": "Livret A",
@@ -119,34 +119,6 @@
       "duree": "boosté",
       "plafond": "voir site",
       "lien": "https://www.renaultbank.fr"
-    },
-    {
-      "banque": "Cashbee",
-      "taux": "4,00 %",
-      "duree": "6 mois",
-      "plafond": "voir site",
-      "lien": "https://www.cashbee.fr"
-    },
-    {
-      "banque": "Placement Direct",
-      "taux": "4,00 %",
-      "duree": "6 mois",
-      "plafond": "voir site",
-      "lien": "https://www.placementdirect.fr"
-    },
-    {
-      "banque": "Meilleurtaux",
-      "taux": "4,00 %",
-      "duree": "6 mois",
-      "plafond": "voir site",
-      "lien": "https://placement.meilleurtaux.com"
-    },
-    {
-      "banque": "Ramify",
-      "taux": "4,05 %",
-      "duree": "6 mois",
-      "plafond": "voir site",
-      "lien": "https://www.ramify.fr"
     }
   ],
   "top_actions": [
