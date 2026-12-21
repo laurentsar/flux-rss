@@ -1,201 +1,13 @@
 {
- "generated": "2026-12-20T19:15:34+01:00",
+ "generated": "2026-12-21T07:15:10+01:00",
  "source": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
- "count": 35,
+ "count": 34,
  "programmes": [
-  {
-   "title": "Rugby : Reichel Espoirs Élite",
-   "date": "2026-12-20",
-   "time": "17:52",
-   "desc": "Rugby",
-   "chaine": [
-    "TV7 Bordeaux"
-   ],
-   "tvg": {
-    "TV7 Bordeaux": [
-     "TV7.Bordeaux.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Canal Rugby Club",
-   "date": "2026-12-20",
-   "time": "20:23",
-   "desc": "Le magazine met à l'honneur le Top 14 dont les rencontres sont proposées en exclusivité et en intégralité sur les chaînes Canal+. L'émission",
-   "chaine": [
-    "Canal+ Live 1"
-   ],
-   "tvg": {
-    "Canal+ Live 1": [
-     "CANAL+LIVE.1.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Canal Rugby Club",
-   "date": "2026-12-20",
-   "time": "20:25",
-   "desc": "Le magazine met à l'honneur le Top 14 dont les rencontres sont proposées en exclusivité et en intégralité sur les chaînes Canal+. L'émission",
-   "chaine": [
-    "Canal+"
-   ],
-   "tvg": {
-    "Canal+": [
-     "CANAL+.UHD.HDR.fr",
-     "CANAL+.UHD.fr",
-     "CANAL+.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Avant-match Top 14",
-   "date": "2026-12-20",
-   "time": "21:00",
-   "desc": "Le résumé des conférences de presse des protagonistes, les enjeux de la rencontre, et la présentation des deux équipes en lice à découvrir d",
-   "chaine": [
-    "Canal+ Live 1"
-   ],
-   "tvg": {
-    "Canal+ Live 1": [
-     "CANAL+LIVE.1.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Avant-match Top 14",
-   "date": "2026-12-20",
-   "time": "21:01",
-   "desc": "Le résumé des conférences de presse des protagonistes, les enjeux de la rencontre, et la présentation des deux équipes en lice à découvrir d",
-   "chaine": [
-    "Canal+"
-   ],
-   "tvg": {
-    "Canal+": [
-     "CANAL+.UHD.HDR.fr",
-     "CANAL+.UHD.fr",
-     "CANAL+.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Bordeaux-Bègles / Pau",
-   "date": "2026-12-20",
-   "time": "21:03",
-   "desc": "L'Union Bordeaux-Bègles quitte son antre habituel de Chaban-Delmas pour investir le Stade Atlantique de Bordeaux Métropole, à l'occasion de ",
-   "chaine": [
-    "Canal+ Live 1"
-   ],
-   "tvg": {
-    "Canal+ Live 1": [
-     "CANAL+LIVE.1.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Bordeaux-Bègles / Pau",
-   "date": "2026-12-20",
-   "time": "21:05",
-   "desc": "L'Union Bordeaux-Bègles quitte son antre habituel de Chaban-Delmas pour investir le Stade Atlantique de Bordeaux Métropole, à l'occasion de ",
-   "chaine": [
-    "Canal+"
-   ],
-   "tvg": {
-    "Canal+": [
-     "CANAL+.UHD.HDR.fr",
-     "CANAL+.UHD.fr",
-     "CANAL+.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Canal Rugby Club le débrief",
-   "date": "2026-12-20",
-   "time": "22:58",
-   "desc": "Le Canal Rugby Club, l'émission référence du rugby encadre le grand match en prime avec un avant match complet et un debrief. L'ensemble des",
-   "chaine": [
-    "Canal+ Live 1"
-   ],
-   "tvg": {
-    "Canal+ Live 1": [
-     "CANAL+LIVE.1.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Canal Rugby Club le débrief",
-   "date": "2026-12-20",
-   "time": "23:02",
-   "desc": "Le Canal Rugby Club, l'émission référence du rugby encadre le grand match en prime avec un avant match complet et un debrief. L'ensemble des",
-   "chaine": [
-    "Canal+"
-   ],
-   "tvg": {
-    "Canal+": [
-     "CANAL+.UHD.HDR.fr",
-     "CANAL+.UHD.fr",
-     "CANAL+.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Bordeaux-Bègles / Pau",
-   "date": "2026-12-20",
-   "time": "23:23",
-   "desc": "L'Union Bordeaux-Bègles quitte son antre habituel de Chaban-Delmas pour investir le Stade Atlantique de Bordeaux Métropole, à l'occasion de ",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
   {
    "title": "Bayonne / Perpignan",
    "date": "2026-12-21",
    "time": "08:35",
-   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
+   "desc": ".",
    "chaine": [
     "Canal+ Sport"
    ],
@@ -634,6 +446,168 @@
    "tvg": {
     "Canal+ Sport": [
      "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Valence-Romans / Agen",
+   "date": "2026-12-23",
+   "time": "07:22",
+   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Challenge Cup",
+   "date": "2026-12-23",
+   "time": "08:00",
+   "desc": "Après sa victoire à Edimbourg lors de la 1re journée, Toulon reçoit Black Lion, pour le compte de la 2e journée. Melvyn Jaminet et ses coéqu",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Racing 92 / Vannes",
+   "date": "2026-12-23",
+   "time": "09:05",
+   "desc": ".",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Stade Français Paris / Toulouse",
+   "date": "2026-12-23",
+   "time": "10:49",
+   "desc": "Une affiche de prestige ce soir au Stade de France avec le leader toulousain qui vient défier le Stade Français pour une rencontre important",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Fractionné Rugby",
+   "date": "2026-12-23",
+   "time": "12:34",
+   "desc": "Sport noble par excellence, le rugby figure parmi les disciplines les plus populaires. Garants du fairplay, les joueurs cachent de véritable",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Bordeaux-Bègles / Pau",
+   "date": "2026-12-23",
+   "time": "15:20",
+   "desc": "L'Union Bordeaux-Bègles quitte son antre habituel de Chaban-Delmas pour investir le Stade Atlantique de Bordeaux Métropole, à l'occasion de ",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Afrique du Sud : Le rugby dans la peau",
+   "date": "2026-12-23",
+   "time": "16:00",
+   "desc": "Depuis 2022, les clubs sud-africains participent aux compétitions européennes de clubs de rugby, Champions Cup et challenge Cup. Laurent Bid",
+   "chaine": [
+    "beIN Sports 1"
+   ],
+   "tvg": {
+    "beIN Sports 1": [
+     "beIN.SPORTS.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Les meilleurs moments",
+   "date": "2026-12-23",
+   "time": "17:03",
+   "desc": "La tournée de rugby néo-zélandaise en Afrique du Sud, présentée comme \"la plus grande rivalité du rugby\", est une tournée internationale pro",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2026-12-23",
+   "time": "21:00",
+   "desc": "Le Racing 92 reçoit Gloucester, à la Plenitude Arena de Nanterre, pour une affiche européenne inédite comptant pour la 2e journée de la Cham",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
     ]
    },
    "cats": [
