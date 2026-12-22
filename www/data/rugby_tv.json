@@ -1,120 +1,12 @@
 {
- "generated": "2026-12-21T19:15:15+01:00",
+ "generated": "2026-12-22T07:15:12+01:00",
  "source": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
  "count": 25,
  "programmes": [
   {
    "title": "ASM Clermont / Montpellier",
-   "date": "2026-12-21",
-   "time": "18:38",
-   "desc": "En déplacement en Auvergne, Montpellier veut confirmer son statut de prétendant au Top 6, et entend bien venir chercher les points de la vic",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Canal Rugby Club",
-   "date": "2026-12-21",
-   "time": "20:24",
-   "desc": "Le magazine met à l'honneur le Top 14 dont les rencontres sont proposées en exclusivité et en intégralité sur les chaînes Canal+. L'émission",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Bordeaux-Bègles / Pau",
-   "date": "2026-12-21",
-   "time": "21:00",
-   "desc": "L'Union Bordeaux-Bègles quitte son antre habituel de Chaban-Delmas pour investir le Stade Atlantique de Bordeaux Métropole, à l'occasion de ",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Canal Rugby Club le débrief",
-   "date": "2026-12-21",
-   "time": "22:44",
-   "desc": "Le Canal Rugby Club, l'émission référence du rugby encadre le grand match en prime avec un avant match complet et un debrief. L'ensemble des",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Lyon / Bobigny",
-   "date": "2026-12-21",
-   "time": "22:59",
-   "desc": "A la lutte avec le Stade Rochelais pour éviter la dernière place et la relégation en Elite 2 la saison prochaine, les Lyonnaises doivent imp",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Le pacte des Louves (Bobigny Rugby)",
    "date": "2026-12-22",
-   "time": "00:41",
-   "desc": "Elles sont agent de sécurité à la RATP, chargée de communication dans une ONG ou encore professeure d’E.P.S. le jour… Mais aussi joueuses de",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "ASM Clermont / Montpellier",
-   "date": "2026-12-22",
-   "time": "07:24",
+   "time": "07:21",
    "desc": "En déplacement en Auvergne, Montpellier veut confirmer son statut de prétendant au Top 6, et entend bien venir chercher les points de la vic",
    "chaine": [
     "Canal+ Sport"
@@ -132,7 +24,7 @@
   {
    "title": "Stade Français Paris / Toulouse",
    "date": "2026-12-22",
-   "time": "09:07",
+   "time": "09:04",
    "desc": "Une affiche de prestige ce soir au Stade de France avec le leader toulousain qui vient défier le Stade Français pour une rencontre important",
    "chaine": [
     "Canal+ Sport"
@@ -168,7 +60,7 @@
   {
    "title": "Canal Rugby Club",
    "date": "2026-12-22",
-   "time": "10:50",
+   "time": "10:51",
    "desc": "Le magazine met à l'honneur le Top 14 dont les rencontres sont proposées en exclusivité et en intégralité sur les chaînes Canal+. L'émission",
    "chaine": [
     "Canal+ Sport"
@@ -204,7 +96,7 @@
   {
    "title": "Canal Rugby Club le débrief",
    "date": "2026-12-22",
-   "time": "13:08",
+   "time": "13:06",
    "desc": "Le Canal Rugby Club, l'émission référence du rugby encadre le grand match en prime avec un avant match complet et un debrief. L'ensemble des",
    "chaine": [
     "Canal+ Sport"
@@ -222,7 +114,7 @@
   {
    "title": "Oyonnax / Colomiers",
    "date": "2026-12-22",
-   "time": "16:40",
+   "time": "16:45",
    "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
    "chaine": [
     "Canal+ Sport"
@@ -240,7 +132,7 @@
   {
    "title": "Lyon / Bobigny",
    "date": "2026-12-22",
-   "time": "18:22",
+   "time": "18:30",
    "desc": "A la lutte avec le Stade Rochelais pour éviter la dernière place et la relégation en Elite 2 la saison prochaine, les Lyonnaises doivent imp",
    "chaine": [
     "Canal+ Sport"
@@ -258,7 +150,7 @@
   {
    "title": "Fractionné Rugby",
    "date": "2026-12-22",
-   "time": "20:38",
+   "time": "20:37",
    "desc": "Sport noble par excellence, le rugby figure parmi les disciplines les plus populaires. Garants du fairplay, les joueurs cachent de véritable",
    "chaine": [
     "Canal+ Sport"
@@ -276,7 +168,7 @@
   {
    "title": "Stade Français Paris / Toulouse",
    "date": "2026-12-22",
-   "time": "22:17",
+   "time": "22:18",
    "desc": "Une affiche de prestige ce soir au Stade de France avec le leader toulousain qui vient défier le Stade Français pour une rencontre important",
    "chaine": [
     "Canal+ Sport"
@@ -294,7 +186,7 @@
   {
    "title": "Valence-Romans / Agen",
    "date": "2026-12-23",
-   "time": "07:22",
+   "time": "07:37",
    "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
    "chaine": [
     "Canal+ Sport"
@@ -330,7 +222,7 @@
   {
    "title": "Racing 92 / Vannes",
    "date": "2026-12-23",
-   "time": "09:05",
+   "time": "09:11",
    "desc": ".",
    "chaine": [
     "Canal+ Sport"
@@ -348,7 +240,7 @@
   {
    "title": "Stade Français Paris / Toulouse",
    "date": "2026-12-23",
-   "time": "10:49",
+   "time": "10:45",
    "desc": "Une affiche de prestige ce soir au Stade de France avec le leader toulousain qui vient défier le Stade Français pour une rencontre important",
    "chaine": [
     "Canal+ Sport"
@@ -384,7 +276,7 @@
   {
    "title": "Bordeaux-Bègles / Pau",
    "date": "2026-12-23",
-   "time": "15:20",
+   "time": "15:18",
    "desc": "L'Union Bordeaux-Bègles quitte son antre habituel de Chaban-Delmas pour investir le Stade Atlantique de Bordeaux Métropole, à l'occasion de ",
    "chaine": [
     "Canal+ Sport"
@@ -420,7 +312,7 @@
   {
    "title": "Les meilleurs moments",
    "date": "2026-12-23",
-   "time": "17:03",
+   "time": "16:59",
    "desc": "La tournée de rugby néo-zélandaise en Afrique du Sud, présentée comme \"la plus grande rivalité du rugby\", est une tournée internationale pro",
    "chaine": [
     "Canal+ Sport"
@@ -440,6 +332,114 @@
    "date": "2026-12-23",
    "time": "21:00",
    "desc": "Le Racing 92 reçoit Gloucester, à la Plenitude Arena de Nanterre, pour une affiche européenne inédite comptant pour la 2e journée de la Cham",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Lyon / Bobigny",
+   "date": "2026-12-24",
+   "time": "07:27",
+   "desc": "A la lutte avec le Stade Rochelais pour éviter la dernière place et la relégation en Elite 2 la saison prochaine, les Lyonnaises doivent imp",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Pro D2",
+   "date": "2026-12-24",
+   "time": "09:09",
+   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Stade Français Paris / Toulouse",
+   "date": "2026-12-24",
+   "time": "10:51",
+   "desc": "Une affiche de prestige ce soir au Stade de France avec le leader toulousain qui vient défier le Stade Français pour une rencontre important",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Afrique du Sud : Le rugby dans la peau",
+   "date": "2026-12-24",
+   "time": "18:30",
+   "desc": "Depuis 2022, les clubs sud-africains participent aux compétitions européennes de clubs de rugby, Champions Cup et challenge Cup. Laurent Bid",
+   "chaine": [
+    "beIN Sports 1"
+   ],
+   "tvg": {
+    "beIN Sports 1": [
+     "beIN.SPORTS.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Afrique du Sud : Le rugby dans la peau",
+   "date": "2026-12-24",
+   "time": "22:00",
+   "desc": "Depuis 2022, les clubs sud-africains participent aux compétitions européennes de clubs de rugby, Champions Cup et challenge Cup. Laurent Bid",
+   "chaine": [
+    "beIN Sports 2"
+   ],
+   "tvg": {
+    "beIN Sports 2": [
+     "beIN.SPORTS.2.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2026-12-25",
+   "time": "00:15",
+   "desc": "L'Union Bordeaux-Bègles, double championne d'Europe en titre, reçoit les DHL Stormers, au stade Chaban-Delmas, pour la 2e journée de Champio",
    "chaine": [
     "beIN Sports 3"
    ],
