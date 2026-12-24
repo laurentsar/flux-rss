@@ -1,62 +1,8 @@
 {
- "generated": "2026-12-24T07:15:08+01:00",
+ "generated": "2026-12-24T19:15:11+01:00",
  "source": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
- "count": 18,
+ "count": 15,
  "programmes": [
-  {
-   "title": "Lyon / Bobigny",
-   "date": "2026-12-24",
-   "time": "07:41",
-   "desc": "A la lutte avec le Stade Rochelais pour éviter la dernière place et la relégation en Elite 2 la saison prochaine, les Lyonnaises doivent imp",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Oyonnax / Colomiers",
-   "date": "2026-12-24",
-   "time": "09:14",
-   "desc": "Retransmission d'un match du championnat de France de deuxième division de rugby appelé Pro D2, une compétition de rugby à XV. Organisé depu",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "ASM Clermont / Montpellier",
-   "date": "2026-12-24",
-   "time": "10:59",
-   "desc": "En déplacement en Auvergne, Montpellier veut confirmer son statut de prétendant au Top 6, et entend bien venir chercher les points de la vic",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
   {
    "title": "Afrique du Sud : Le rugby dans la peau",
    "date": "2026-12-24",
