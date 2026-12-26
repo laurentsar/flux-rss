@@ -1,26 +1,8 @@
 {
- "generated": "2026-12-26T07:15:11+01:00",
+ "generated": "2026-12-26T19:15:09+01:00",
  "source": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
- "count": 32,
+ "count": 31,
  "programmes": [
-  {
-   "title": "Les meilleurs moments",
-   "date": "2026-12-26",
-   "time": "07:44",
-   "desc": "La tournée de rugby néo-zélandaise en Afrique du Sud, présentée comme \"la plus grande rivalité du rugby\", est une tournée internationale pro",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
   {
    "title": "Canal Rugby Manager",
    "date": "2026-12-26",
