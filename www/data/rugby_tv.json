@@ -1,62 +1,8 @@
 {
- "generated": "2026-12-25T19:15:07+01:00",
+ "generated": "2026-12-26T07:15:11+01:00",
  "source": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
- "count": 26,
+ "count": 32,
  "programmes": [
-  {
-   "title": "Fractionné Rugby",
-   "date": "2026-12-25",
-   "time": "17:31",
-   "desc": "Sport noble par excellence, le rugby figure parmi les disciplines les plus populaires. Garants du fairplay, les joueurs cachent de véritable",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Rugby : Champions Cup",
-   "date": "2026-12-25",
-   "time": "22:00",
-   "desc": "L'Union Bordeaux-Bègles, double championne d'Europe en titre, reçoit les DHL Stormers, au stade Chaban-Delmas, pour la 2e journée de Champio",
-   "chaine": [
-    "beIN Sports 3"
-   ],
-   "tvg": {
-    "beIN Sports 3": [
-     "beIN.SPORTS.3.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Campeonato Nacional de Rugby",
-   "date": "2026-12-26",
-   "time": "03:00",
-   "desc": "Rugby",
-   "chaine": [
-    "A BOLA TV"
-   ],
-   "tvg": {
-    "A BOLA TV": [
-     "A.BOLA.TV.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
   {
    "title": "Les meilleurs moments",
    "date": "2026-12-26",
@@ -198,14 +144,18 @@
   {
    "title": "Perpignan / Lyon",
    "date": "2026-12-27",
-   "time": "15:50",
+   "time": "15:55",
    "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
    "chaine": [
-    "Canal+ Live 2"
+    "Canal+ Live 2",
+    "Canal+ Sport"
    ],
    "tvg": {
     "Canal+ Live 2": [
      "CANAL+LIVE.2.fr"
+    ],
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
     ]
    },
    "cats": [
@@ -268,24 +218,6 @@
    "approx": false
   },
   {
-   "title": "Perpignan / Lyon",
-   "date": "2026-12-27",
-   "time": "15:55",
-   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
    "title": "Multiplex",
    "date": "2026-12-27",
    "time": "15:55",
@@ -308,29 +240,12 @@
   {
    "title": "Racing 92 / Stade Français Paris",
    "date": "2026-12-27",
-   "time": "17:55",
-   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
-   "chaine": [
-    "Canal+ Live 2"
-   ],
-   "tvg": {
-    "Canal+ Live 2": [
-     "CANAL+LIVE.2.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Racing 92 / Stade Français Paris",
-   "date": "2026-12-27",
    "time": "18:00",
    "desc": "Ce derby marque le tout dernier match du Racing 92 à la Plenitude Arena, son enceinte de Nanterre depuis 2017. Les deux voisins parisiens oc",
    "chaine": [
     "Canal+",
     "Canal+ Live 1",
+    "Canal+ Live 2",
     "Canal+ Sport"
    ],
    "tvg": {
@@ -341,6 +256,9 @@
     ],
     "Canal+ Live 1": [
      "CANAL+LIVE.1.fr"
+    ],
+    "Canal+ Live 2": [
+     "CANAL+LIVE.2.fr"
     ],
     "Canal+ Sport": [
      "CANAL+SPORT.fr"
@@ -357,29 +275,15 @@
    "time": "20:16",
    "desc": "Le magazine met à l'honneur le Top 14 dont les rencontres sont proposées en exclusivité et en intégralité sur les chaînes Canal+. L'émission",
    "chaine": [
-    "Canal+"
+    "Canal+",
+    "Canal+ Live 1"
    ],
    "tvg": {
     "Canal+": [
      "CANAL+.UHD.HDR.fr",
      "CANAL+.UHD.fr",
      "CANAL+.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Canal Rugby Club",
-   "date": "2026-12-27",
-   "time": "20:17",
-   "desc": "Le magazine met à l'honneur le Top 14 dont les rencontres sont proposées en exclusivité et en intégralité sur les chaînes Canal+. L'émission",
-   "chaine": [
-    "Canal+ Live 1"
-   ],
-   "tvg": {
+    ],
     "Canal+ Live 1": [
      "CANAL+LIVE.1.fr"
     ]
@@ -508,6 +412,222 @@
    "tvg": {
     "Canal+ Sport": [
      "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Perpignan / Lyon",
+   "date": "2026-12-28",
+   "time": "09:07",
+   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Vannes / La Rochelle",
+   "date": "2026-12-28",
+   "time": "10:52",
+   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Canal Rugby Manager",
+   "date": "2026-12-28",
+   "time": "12:38",
+   "desc": "Une collection innovante centrée sur le décryptage tactique dans le rugby qui donne les clés des méthodes utilisées par les plus grands coac",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Castres / Bordeaux-Bègles",
+   "date": "2026-12-28",
+   "time": "13:15",
+   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Montpellier / Bayonne",
+   "date": "2026-12-28",
+   "time": "15:00",
+   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Pau / ASM Clermont",
+   "date": "2026-12-28",
+   "time": "16:45",
+   "desc": "La rencontre de la 13e journée de Top 14 entre la Section Paloise et l'ASM Clermont Auvergne se joue au stade du Hameau. Ce match ouvre la t",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Racing 92 / Stade Français Paris",
+   "date": "2026-12-28",
+   "time": "18:31",
+   "desc": "Ce derby marque le tout dernier match du Racing 92 à la Plenitude Arena, son enceinte de Nanterre depuis 2017. Les deux voisins parisiens oc",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Canal Rugby Club",
+   "date": "2026-12-28",
+   "time": "20:18",
+   "desc": "Le magazine met à l'honneur le Top 14 dont les rencontres sont proposées en exclusivité et en intégralité sur les chaînes Canal+. L'émission",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Toulouse / Toulon",
+   "date": "2026-12-28",
+   "time": "21:00",
+   "desc": "L'affiche de clôture de la 13e journée oppose le Stade Toulousain au RC Toulon, au Stadium de Toulouse. Ce choc du Boxing Day marque la fin ",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Canal Rugby Club le débrief",
+   "date": "2026-12-28",
+   "time": "22:44",
+   "desc": "Le Canal Rugby Club, l'émission référence du rugby encadre le grand match en prime avec un avant match complet et un debrief. L'ensemble des",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Best of Rugby",
+   "date": "2026-12-28",
+   "time": "23:00",
+   "desc": "Magazine sportif",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Best of Rugby",
+   "date": "2026-12-29",
+   "time": "00:15",
+   "desc": "Magazine sportif",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
     ]
    },
    "cats": [
