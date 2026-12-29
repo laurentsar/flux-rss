@@ -1,120 +1,12 @@
 {
- "generated": "2026-12-28T19:15:11+01:00",
+ "generated": "2026-12-29T07:15:13+01:00",
  "source": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
- "count": 22,
+ "count": 20,
  "programmes": [
-  {
-   "title": "Racing 92 / Stade Français Paris",
-   "date": "2026-12-28",
-   "time": "18:31",
-   "desc": "Ce derby marque le tout dernier match du Racing 92 à la Plenitude Arena, son enceinte de Nanterre depuis 2017. Les deux voisins parisiens oc",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Canal Rugby Club",
-   "date": "2026-12-28",
-   "time": "20:18",
-   "desc": "Le magazine met à l'honneur le Top 14 dont les rencontres sont proposées en exclusivité et en intégralité sur les chaînes Canal+. L'émission",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Toulouse / Toulon",
-   "date": "2026-12-28",
-   "time": "21:00",
-   "desc": "L'affiche de clôture de la 13e journée oppose le Stade Toulousain au RC Toulon, au Stadium de Toulouse. Ce choc du Boxing Day marque la fin ",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Canal Rugby Club le débrief",
-   "date": "2026-12-28",
-   "time": "22:44",
-   "desc": "Le Canal Rugby Club, l'émission référence du rugby encadre le grand match en prime avec un avant match complet et un debrief. L'ensemble des",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Best of Rugby",
-   "date": "2026-12-28",
-   "time": "23:00",
-   "desc": "Magazine sportif",
-   "chaine": [
-    "beIN Sports 3"
-   ],
-   "tvg": {
-    "beIN Sports 3": [
-     "beIN.SPORTS.3.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Best of Rugby",
-   "date": "2026-12-29",
-   "time": "00:15",
-   "desc": "Magazine sportif",
-   "chaine": [
-    "beIN Sports 3"
-   ],
-   "tvg": {
-    "beIN Sports 3": [
-     "beIN.SPORTS.3.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
   {
    "title": "Histoire de champions rugby",
    "date": "2026-12-29",
-   "time": "07:05",
+   "time": "07:18",
    "desc": "Histoire de champions rugby revisite les grandes figures et les moments marquants du rugby, en retraçant les parcours, exploits et épisodes ",
    "chaine": [
     "Canal+ Sport"
@@ -132,7 +24,7 @@
   {
    "title": "Racing 92 / Stade Français Paris",
    "date": "2026-12-29",
-   "time": "08:40",
+   "time": "08:53",
    "desc": "Ce derby marque le tout dernier match du Racing 92 à la Plenitude Arena, son enceinte de Nanterre depuis 2017. Les deux voisins parisiens oc",
    "chaine": [
     "Canal+ Sport"
@@ -168,7 +60,7 @@
   {
    "title": "Canal Rugby Club",
    "date": "2026-12-29",
-   "time": "10:24",
+   "time": "10:36",
    "desc": "Le magazine met à l'honneur le Top 14 dont les rencontres sont proposées en exclusivité et en intégralité sur les chaînes Canal+. L'émission",
    "chaine": [
     "Canal+ Sport"
@@ -186,7 +78,7 @@
   {
    "title": "Toulouse / Toulon",
    "date": "2026-12-29",
-   "time": "11:04",
+   "time": "11:28",
    "desc": "L'affiche de clôture de la 13e journée oppose le Stade Toulousain au RC Toulon, au Stadium de Toulouse. Ce choc du Boxing Day marque la fin ",
    "chaine": [
     "Canal+ Sport"
@@ -204,7 +96,7 @@
   {
    "title": "Canal Rugby Club le débrief",
    "date": "2026-12-29",
-   "time": "12:50",
+   "time": "13:02",
    "desc": "Le Canal Rugby Club, l'émission référence du rugby encadre le grand match en prime avec un avant match complet et un debrief. L'ensemble des",
    "chaine": [
     "Canal+ Sport"
@@ -222,8 +114,8 @@
   {
    "title": "Montpellier / Bayonne",
    "date": "2026-12-29",
-   "time": "17:00",
-   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
+   "time": "17:10",
+   "desc": ".",
    "chaine": [
     "Canal+ Sport"
    ],
@@ -240,7 +132,7 @@
   {
    "title": "Toulouse / Toulon",
    "date": "2026-12-29",
-   "time": "18:44",
+   "time": "18:57",
    "desc": "L'affiche de clôture de la 13e journée oppose le Stade Toulousain au RC Toulon, au Stadium de Toulouse. Ce choc du Boxing Day marque la fin ",
    "chaine": [
     "Canal+ Sport"
@@ -312,8 +204,8 @@
   {
    "title": "Montpellier / Bayonne",
    "date": "2026-12-30",
-   "time": "08:36",
-   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
+   "time": "08:41",
+   "desc": ".",
    "chaine": [
     "Canal+ Sport"
    ],
@@ -348,7 +240,7 @@
   {
    "title": "Pau / ASM Clermont",
    "date": "2026-12-30",
-   "time": "10:21",
+   "time": "10:28",
    "desc": "La rencontre de la 13e journée de Top 14 entre la Section Paloise et l'ASM Clermont Auvergne se joue au stade du Hameau. Ce match ouvre la t",
    "chaine": [
     "Canal+ Sport"
@@ -366,7 +258,7 @@
   {
    "title": "Fractionné Rugby",
    "date": "2026-12-30",
-   "time": "12:09",
+   "time": "12:12",
    "desc": "Sport noble par excellence, le rugby figure parmi les disciplines les plus populaires. Garants du fairplay, les joueurs cachent de véritable",
    "chaine": [
     "Canal+ Sport"
@@ -392,6 +284,78 @@
    "tvg": {
     "Canal+ Sport": [
      "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Toulouse / Toulon",
+   "date": "2026-12-31",
+   "time": "08:37",
+   "desc": "L'affiche de clôture de la 13e journée oppose le Stade Toulousain au RC Toulon, au Stadium de Toulouse. Ce choc du Boxing Day marque la fin ",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2026-12-31",
+   "time": "10:00",
+   "desc": "L'Aviva Stadium de Dublin accueille la première demi-finale de la Champions Cup entre la province irlandaise du Leinster et le Rugby Club To",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Castres / Bordeaux-Bègles",
+   "date": "2026-12-31",
+   "time": "10:22",
+   "desc": ".",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2026-12-31",
+   "time": "14:00",
+   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
     ]
    },
    "cats": [
