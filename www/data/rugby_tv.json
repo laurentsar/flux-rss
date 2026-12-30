@@ -1,80 +1,8 @@
 {
- "generated": "2026-12-29T19:15:40+01:00",
+ "generated": "2026-12-30T07:15:14+01:00",
  "source": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
- "count": 13,
+ "count": 15,
  "programmes": [
-  {
-   "title": "Toulouse / Toulon",
-   "date": "2026-12-29",
-   "time": "18:57",
-   "desc": "L'affiche de clôture de la 13e journée oppose le Stade Toulousain au RC Toulon, au Stadium de Toulouse. Ce choc du Boxing Day marque la fin ",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Fractionné Rugby",
-   "date": "2026-12-29",
-   "time": "20:36",
-   "desc": "Sport noble par excellence, le rugby figure parmi les disciplines les plus populaires. Garants du fairplay, les joueurs cachent de véritable",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Afrique du Sud : Le rugby dans la peau",
-   "date": "2026-12-29",
-   "time": "21:00",
-   "desc": "Depuis 2022, les clubs sud-africains participent aux compétitions européennes de clubs de rugby, Champions Cup et challenge Cup. Laurent Bid",
-   "chaine": [
-    "beIN Sports 1"
-   ],
-   "tvg": {
-    "beIN Sports 1": [
-     "beIN.SPORTS.1.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Racing 92 / Stade Français Paris",
-   "date": "2026-12-30",
-   "time": "00:24",
-   "desc": "Ce derby marque le tout dernier match du Racing 92 à la Plenitude Arena, son enceinte de Nanterre depuis 2017. Les deux voisins parisiens oc",
-   "chaine": [
-    "Canal+ Sport"
-   ],
-   "tvg": {
-    "Canal+ Sport": [
-     "CANAL+SPORT.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
   {
    "title": "Montpellier / Bayonne",
    "date": "2026-12-30",
@@ -168,7 +96,7 @@
   {
    "title": "Toulouse / Toulon",
    "date": "2026-12-31",
-   "time": "08:37",
+   "time": "08:58",
    "desc": "L'affiche de clôture de la 13e journée oppose le Stade Toulousain au RC Toulon, au Stadium de Toulouse. Ce choc du Boxing Day marque la fin ",
    "chaine": [
     "Canal+ Sport"
@@ -204,7 +132,7 @@
   {
    "title": "Castres / Bordeaux-Bègles",
    "date": "2026-12-31",
-   "time": "10:22",
+   "time": "10:32",
    "desc": ".",
    "chaine": [
     "Canal+ Sport"
@@ -224,6 +152,114 @@
    "date": "2026-12-31",
    "time": "14:00",
    "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2027-01-01",
+   "time": "08:00",
+   "desc": "L'Aviva Stadium de Dublin accueille la première demi-finale de la Champions Cup entre la province irlandaise du Leinster et le Rugby Club To",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2027-01-01",
+   "time": "10:00",
+   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2027-01-01",
+   "time": "14:00",
+   "desc": "Tenants du titre depuis leur victoire en 2025 contre les Northampton Saints, les joueurs de l'UBB sont de nouveau en finale de la Champions ",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Afrique du Sud : Le rugby dans la peau",
+   "date": "2027-01-01",
+   "time": "17:30",
+   "desc": "Depuis 2022, les clubs sud-africains participent aux compétitions européennes de clubs de rugby, Champions Cup et challenge Cup. Laurent Bid",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Best of Rugby",
+   "date": "2027-01-01",
+   "time": "18:00",
+   "desc": "Magazine sportif",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Best of Rugby",
+   "date": "2027-01-01",
+   "time": "19:15",
+   "desc": "Magazine sportif",
    "chaine": [
     "beIN Sports 3"
    ],
