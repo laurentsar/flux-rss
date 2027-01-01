@@ -1,7 +1,7 @@
 'use strict';
 
 /* ---------- config ---------- */
-const APP_VERSION = '5.63';
+const APP_VERSION = '5.64';
 const GITHUB_REPO = 'laurentsar/flux-rss';
 const PALETTE = ['#ef4444','#2563eb','#16a34a','#9333ea','#ea580c','#0891b2','#db2777','#4f46e5'];
 const CAT_COLORS = {
@@ -205,7 +205,7 @@ async function httpGet(url){
     return typeof r.data === 'string' ? r.data : JSON.stringify(r.data);
   }
 
-  if (HA_WEB && haMem[url]) return haMem[url];
+  if (!isNative && haMem[url]) return haMem[url];
 
   // navigateur : direct avec timeout court (la plupart des flux n'envoient pas
   // d'en-tête CORS et échouent tout de suite), puis repli sur les passerelles
@@ -218,15 +218,16 @@ async function httpGet(url){
   }
 }
 
-/* Version web servie par Home Assistant (/local/flux-rss/) : les flux y sont
- * préparés toutes les 30 min par tools/ha_cache.py, un fichier par catégorie.
- * Tout le reste (scores, nouveautés) passe par le relais HA flux_proxy, limité
+/* Version web : les flux sont préparés par tools/ha_cache.py, un fichier par
+ * catégorie (toutes les 30 min sur Home Assistant, toutes les heures sur GitHub
+ * Pages). Sur Home Assistant (/local/flux-rss/), tout le reste (scores,
+ * nouveautés) passe en plus par le relais HA flux_proxy, limité
  * à une liste d'hôtes ; absent → on retombe sur les passerelles publiques. */
 const HA_WEB = !isNative && location.pathname.startsWith('/local/');
 const haMem = {};           // url -> XML, pour les appels hors catégorie (nouveautés)
 let haRelayOff = false;
 async function haFeeds(catId){
-  if (!HA_WEB) return {};
+  if (isNative) return {};
   try{
     const r = await fetchWithTimeout(`data/cache/${catId}.json?t=${Math.floor(Date.now()/120000)}`, {cache:'no-store'}, 10000);
     const feeds = r.ok ? (await r.json()).feeds || {} : {};
@@ -2223,12 +2224,12 @@ async function loadCategory(cat, {silent=false}={}){
     const kind = tab==='pods' ? (f.kind||'audio') : null;
     let got;
     try{
-      if (HA_WEB && ready[f.url]){
+      if (ready[f.url]){
         got = parseFeed(ready[f.url], f.name, kind);
         if (got.length){ acc = acc.concat(got); schedulePaint(); return got; }
       }
       // Flux par défaut absent du cache = site en panne : ne pas attendre 30 s les passerelles.
-      if (HA_WEB && Object.keys(ready).length && DEFAULT_URLS().has(f.url)) return [];
+      if (Object.keys(ready).length && DEFAULT_URLS().has(f.url)) return [];
       got = parseFeed(await httpGet(f.url), f.name, kind);
       if (!got.length) throw new Error('flux vide');
     }catch(e){
@@ -2250,7 +2251,7 @@ async function loadCategory(cat, {silent=false}={}){
     localStorage.setItem(cacheKey(cat.id, tab), JSON.stringify({ts, items}));
     render(items, cat.id, ts);
   } else if (!cached){
-    elStatus.textContent = isNative || HA_WEB
+    elStatus.textContent = isNative || Object.keys(ready).length
       ? (tab==='pods' ? 'Aucun épisode récent.' : 'Aucun article récupéré. Vérifie ta connexion.')
       : "Aucun article : les passerelles CORS ne répondent pas. Réessaie plus tard (l'APK, elle, lit les flux directement).";
   }

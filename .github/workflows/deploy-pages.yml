@@ -7,6 +7,8 @@ on:
       - 'www/data/rugby_tv.json'
       - 'www/data/banking.json'
   workflow_dispatch:
+  schedule:
+    - cron: '17 4-22 * * *'   # flux préparés pour la version web (heure UTC)
 
 permissions:
   contents: read
@@ -28,6 +30,14 @@ jobs:
 
       - name: Configure Pages
         uses: actions/configure-pages@1f0c5cde4bc74cd7e1254d0cb4de8d49e9068c7d # v4
+
+      # Un navigateur ne peut pas lire les flux des autres sites : on les joint au site.
+      - name: Préparer les flux
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          FLUX_DEST: www
+        run: python3 tools/ha_cache.py --tout && rm -f www/data/cache/*.gz
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3

@@ -1,4 +1,4 @@
-const CACHE = 'flux-rss-app-v5.63';
+const CACHE = 'flux-rss-app-v5.64';
 const SHELL = [
   './', './index.html', './styles.css', './app.js', './autobackup.js',
   './data/feeds.json', './data/events.json', './data/rugby_tv.json', './manifest.webmanifest',
