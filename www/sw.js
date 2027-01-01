@@ -1,11 +1,11 @@
-const CACHE = 'flux-rss-app-v5.62';
+const CACHE = 'flux-rss-app-v5.63';
 const SHELL = [
   './', './index.html', './styles.css', './app.js', './autobackup.js',
   './data/feeds.json', './data/events.json', './data/rugby_tv.json', './manifest.webmanifest',
   './img/icon-192.png', './img/icon-512.png',
 ];
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(()=>self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL.map(u => new Request(u, {cache: 'reload'})))).then(()=>self.skipWaiting()));
 });
 self.addEventListener('activate', (e) => {
   // clients.claim() déclenche 'controllerchange' dans les pages ouvertes,

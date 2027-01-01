@@ -1,7 +1,7 @@
 'use strict';
 
 /* ---------- config ---------- */
-const APP_VERSION = '5.62';
+const APP_VERSION = '5.63';
 const GITHUB_REPO = 'laurentsar/flux-rss';
 const PALETTE = ['#ef4444','#2563eb','#16a34a','#9333ea','#ea580c','#0891b2','#db2777','#4f46e5'];
 const CAT_COLORS = {
@@ -205,6 +205,8 @@ async function httpGet(url){
     return typeof r.data === 'string' ? r.data : JSON.stringify(r.data);
   }
 
+  if (HA_WEB && haMem[url]) return haMem[url];
+
   // navigateur : direct avec timeout court (la plupart des flux n'envoient pas
   // d'en-tête CORS et échouent tout de suite), puis repli sur les passerelles
   try{
@@ -216,8 +218,34 @@ async function httpGet(url){
   }
 }
 
+/* Version web servie par Home Assistant (/local/flux-rss/) : les flux y sont
+ * préparés toutes les 30 min par tools/ha_cache.py, un fichier par catégorie.
+ * Tout le reste (scores, nouveautés) passe par le relais HA flux_proxy, limité
+ * à une liste d'hôtes ; absent → on retombe sur les passerelles publiques. */
+const HA_WEB = !isNative && location.pathname.startsWith('/local/');
+const haMem = {};           // url -> XML, pour les appels hors catégorie (nouveautés)
+let haRelayOff = false;
+async function haFeeds(catId){
+  if (!HA_WEB) return {};
+  try{
+    const r = await fetchWithTimeout(`data/cache/${catId}.json?t=${Math.floor(Date.now()/120000)}`, {cache:'no-store'}, 10000);
+    const feeds = r.ok ? (await r.json()).feeds || {} : {};
+    return Object.assign(haMem, feeds) && feeds;
+  }catch(e){ return {}; }
+}
+async function viaHa(url){
+  if (!HA_WEB || haRelayOff) return null;
+  try{
+    const r = await fetchWithTimeout('/api/flux_proxy?url=' + encodeURIComponent(url), {credentials:'omit'}, 15000);
+    if (r.status === 404) haRelayOff = true;   // relais pas installé
+    return r.ok ? r : null;
+  }catch(e){ return null; }
+}
+
 // Essaie les passerelles CORS en partant de la dernière qui a marché.
 async function viaProxy(url, asJson=false){
+  const ha = await viaHa(url);
+  if (ha) return asJson ? await ha.json() : await ha.text();
   let lastErr;
   for (let i = 0; i < PROXIES.length; i++){
     const idx = (proxyIdx + i) % PROXIES.length;
@@ -1507,6 +1535,7 @@ async function loadChangelogLive(cat){
   if (!elChangelogLive) return;
   const clCatId = cat.id;
   const feeds = (cat.feeds_changelog || []).filter(f => !f.off);
+  if (feeds.length) await haFeeds(cat.id);
   const scraperFn = cat.id==='tesla' ? loadTeslaReleaseNotes
     : cat.id==='domotique' ? loadHAChangelog
     : cat.id==='ia'        ? loadClaudeChangelog
@@ -1775,6 +1804,13 @@ function hideFootballLive(){
 }
 
 /* ---------- chargement catégorie ---------- */
+// Les podcasts sortent souvent une fois par mois : 15 j les masquait tous.
+function maxAge(tab){ return (tab==='pods' ? 90 : 15)*24*3600*1000; }
+let _defaultUrls = null;
+function DEFAULT_URLS(){
+  if (!_defaultUrls) _defaultUrls = new Set((DEFAULTS?.categories||[]).flatMap(c=>[...(c.feeds||[]),...(c.feeds_en||[])]).map(f=>f.url));
+  return _defaultUrls;
+}
 function cacheKey(id, tab){ return 'feedcache:'+id+(tab==='pods'?':pod':''); }
 
 /* barre de sous-onglets Articles / Podcasts (affichée seulement si la catégorie a des podcasts) */
@@ -2124,7 +2160,7 @@ async function loadCategory(cat, {silent=false}={}){
   // cache immédiat
   let cached = null;
   try{ cached = JSON.parse(localStorage.getItem(cacheKey(cat.id, currentTab)) || 'null'); }catch(e){}
-  if (cached?.items) { const _c=Date.now()-15*24*3600*1000; cached.items=cached.items.filter(it=>!it.ts||it.ts>=_c); }
+  if (cached?.items) { const _c=Date.now()-maxAge(currentTab); cached.items=cached.items.filter(it=>!it.ts||it.ts>=_c); }
   const isSlowConn = slowConnection();
   if (cached && cached.items && cached.items.length){
     render(cached.items, cat.id, cached.ts);
@@ -2156,7 +2192,7 @@ async function loadCategory(cat, {silent=false}={}){
   const prepare = (list) => {
     const seen = new Set();
     const seenTitles = new Set();
-    const cutoff = Date.now() - 15*24*3600*1000;
+    const cutoff = Date.now() - maxAge(tab);
     return list
       .filter(it => it.link && !seen.has(it.link) && seen.add(it.link))
       .filter(it => !it.ts || it.ts >= cutoff)
@@ -2182,10 +2218,17 @@ async function loadCategory(cat, {silent=false}={}){
   };
   const schedulePaint = () => { clearTimeout(paintT); paintT = setTimeout(paint, 200); };
 
+  const ready = await haFeeds(cat.id);
   await Promise.allSettled(activeFeeds.map(f => pool(async () => {
     const kind = tab==='pods' ? (f.kind||'audio') : null;
     let got;
     try{
+      if (HA_WEB && ready[f.url]){
+        got = parseFeed(ready[f.url], f.name, kind);
+        if (got.length){ acc = acc.concat(got); schedulePaint(); return got; }
+      }
+      // Flux par défaut absent du cache = site en panne : ne pas attendre 30 s les passerelles.
+      if (HA_WEB && Object.keys(ready).length && DEFAULT_URLS().has(f.url)) return [];
       got = parseFeed(await httpGet(f.url), f.name, kind);
       if (!got.length) throw new Error('flux vide');
     }catch(e){
@@ -2207,8 +2250,8 @@ async function loadCategory(cat, {silent=false}={}){
     localStorage.setItem(cacheKey(cat.id, tab), JSON.stringify({ts, items}));
     render(items, cat.id, ts);
   } else if (!cached){
-    elStatus.textContent = isNative
-      ? 'Aucun article récupéré. Vérifie ta connexion.'
+    elStatus.textContent = isNative || HA_WEB
+      ? (tab==='pods' ? 'Aucun épisode récent.' : 'Aucun article récupéré. Vérifie ta connexion.')
       : "Aucun article : les passerelles CORS ne répondent pas. Réessaie plus tard (l'APK, elle, lit les flux directement).";
   }
 }
@@ -3415,6 +3458,16 @@ async function init(){
       if (lc==='youtube' || lc==='podcasts') localStorage.removeItem('lastCat');
       changed=true;
     }
+    // flux par défaut abandonnés (site mort, adresse changée) : retirés aussi des configs enregistrées
+    const RETIRED = new Set(DEFAULTS.retired || []);
+    if (prevVer < dv && RETIRED.size) DATA.categories.forEach(c=>{
+      ['feeds','feeds_en'].forEach(k=>{
+        if (!Array.isArray(c[k])) return;
+        const n = c[k].length;
+        c[k] = c[k].filter(f=> !RETIRED.has(f.url));
+        if (c[k].length !== n) changed=true;
+      });
+    });
     // nouvelles catégories par défaut -> AJOUTÉES EN FIN (ne bouscule pas TON ordre)
     const haveCats = new Set(DATA.categories.map(c=>c.id));
     DEFAULTS.categories.forEach(c=>{ if(!haveCats.has(c.id)){ DATA.categories.push(clone(c)); haveCats.add(c.id); changed=true; } });
