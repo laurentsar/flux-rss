@@ -1,62 +1,8 @@
 {
- "generated": "2027-01-01T07:15:11+01:00",
+ "generated": "2027-01-01T19:15:26+01:00",
  "source": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
- "count": 6,
+ "count": 3,
  "programmes": [
-  {
-   "title": "Rugby : Champions Cup",
-   "date": "2027-01-01",
-   "time": "08:00",
-   "desc": "L'Aviva Stadium de Dublin accueille la première demi-finale de la Champions Cup entre la province irlandaise du Leinster et le Rugby Club To",
-   "chaine": [
-    "beIN Sports 3"
-   ],
-   "tvg": {
-    "beIN Sports 3": [
-     "beIN.SPORTS.3.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Rugby : Champions Cup",
-   "date": "2027-01-01",
-   "time": "10:00",
-   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
-   "chaine": [
-    "beIN Sports 3"
-   ],
-   "tvg": {
-    "beIN Sports 3": [
-     "beIN.SPORTS.3.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
-  {
-   "title": "Rugby : Champions Cup",
-   "date": "2027-01-01",
-   "time": "14:00",
-   "desc": "Tenants du titre depuis leur victoire en 2025 contre les Northampton Saints, les joueurs de l'UBB sont de nouveau en finale de la Champions ",
-   "chaine": [
-    "beIN Sports 3"
-   ],
-   "tvg": {
-    "beIN Sports 3": [
-     "beIN.SPORTS.3.fr"
-    ]
-   },
-   "cats": [
-    "rugby"
-   ],
-   "approx": false
-  },
   {
    "title": "Afrique du Sud : Le rugby dans la peau",
    "date": "2027-01-01",
