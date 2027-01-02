@@ -1,12 +1,89 @@
 {
- "generated": "2027-01-01T19:15:26+01:00",
+ "generated": "2027-01-02T07:15:11+01:00",
  "source": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
- "count": 3,
+ "count": 50,
  "programmes": [
   {
+   "title": "Rugby : Champions Cup",
+   "date": "2027-01-02",
+   "time": "08:00",
+   "desc": "Retransmission d'un match de Champions Cup de rugby à XV.",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Rugby : Champions Cup",
+   "date": "2027-01-02",
+   "time": "10:00",
+   "desc": "Tenants du titre depuis leur victoire en 2025 contre les Northampton Saints, les joueurs de l'UBB sont de nouveau en finale de la Champions ",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Best of Rugby",
+   "date": "2027-01-02",
+   "time": "14:00",
+   "desc": "Magazine sportif",
+   "chaine": [
+    "beIN Sports 3"
+   ],
+   "tvg": {
+    "beIN Sports 3": [
+     "beIN.SPORTS.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "La Rochelle / Pau",
+   "date": "2027-01-02",
+   "time": "14:20",
+   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
+   "chaine": [
+    "Canal+ Live 1",
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
+    ],
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr",
+     "Canal+.Sport.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
    "title": "Afrique du Sud : Le rugby dans la peau",
-   "date": "2027-01-01",
-   "time": "17:30",
+   "date": "2027-01-02",
+   "time": "15:30",
    "desc": "Depuis 2022, les clubs sud-africains participent aux compétitions européennes de clubs de rugby, Champions Cup et challenge Cup. Laurent Bid",
    "chaine": [
     "beIN Sports 3"
@@ -22,16 +99,18 @@
    "approx": false
   },
   {
-   "title": "Best of Rugby",
-   "date": "2027-01-01",
-   "time": "18:00",
-   "desc": "Magazine sportif",
+   "title": "Avant-match Top 14",
+   "date": "2027-01-02",
+   "time": "16:16",
+   "desc": "Le résumé des conférences de presse des protagonistes, les enjeux de la rencontre, et la présentation des deux équipes en lice à découvrir d",
    "chaine": [
-    "beIN Sports 3"
+    "Canal+"
    ],
    "tvg": {
-    "beIN Sports 3": [
-     "beIN.SPORTS.3.fr"
+    "Canal+": [
+     "CANAL+.UHD.HDR.fr",
+     "CANAL+.UHD.fr",
+     "CANAL+.fr"
     ]
    },
    "cats": [
@@ -40,16 +119,848 @@
    "approx": false
   },
   {
-   "title": "Best of Rugby",
-   "date": "2027-01-01",
-   "time": "19:15",
-   "desc": "Magazine sportif",
+   "title": "Lyon / Racing 92",
+   "date": "2027-01-02",
+   "time": "16:27",
+   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
    "chaine": [
-    "beIN Sports 3"
+    "Canal+ Live 1",
+    "Canal+ Sport"
    ],
    "tvg": {
-    "beIN Sports 3": [
-     "beIN.SPORTS.3.fr"
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
+    ],
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr",
+     "Canal+.Sport.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Multiplex",
+   "date": "2027-01-02",
+   "time": "16:27",
+   "desc": "Quatre matches sont au programme de ce multiplex de la 14e journée du Top 14 : Stade Français / Castres, Bordeaux-Bègles / Perpignan, Clermo",
+   "chaine": [
+    "Canal+"
+   ],
+   "tvg": {
+    "Canal+": [
+     "CANAL+.UHD.HDR.fr",
+     "CANAL+.UHD.fr",
+     "CANAL+.fr",
+     "Canal+.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "ASM Clermont / Vannes",
+   "date": "2027-01-02",
+   "time": "16:30",
+   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
+   "chaine": [
+    "Canal+ Live 2"
+   ],
+   "tvg": {
+    "Canal+ Live 2": [
+     "CANAL+LIVE.2.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Stade Français Paris / Castres",
+   "date": "2027-01-02",
+   "time": "16:30",
+   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
+   "chaine": [
+    "Canal+ Live 3"
+   ],
+   "tvg": {
+    "Canal+ Live 3": [
+     "CANAL+LIVE.3.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Bordeaux-Bègles / Perpignan",
+   "date": "2027-01-02",
+   "time": "16:30",
+   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
+   "chaine": [
+    "Canal+ Live 4"
+   ],
+   "tvg": {
+    "Canal+ Live 4": [
+     "CANAL+LIVE.4.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Débrief Top 14",
+   "date": "2027-01-02",
+   "time": "18:35",
+   "desc": "Les premières réactions après le match de Top 14, les analyses à chaud de la rencontre et l'état d'esprit des joueurs à la sortie de la pelo",
+   "chaine": [
+    "Canal+"
+   ],
+   "tvg": {
+    "Canal+": [
+     "CANAL+.UHD.HDR.fr",
+     "CANAL+.UHD.fr",
+     "CANAL+.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Boxing Day - Le rugby en fêtes",
+   "date": "2027-01-02",
+   "time": "19:06",
+   "desc": "Noël, ses cadeaux, sa bûche… Et ses matches de rugby ! Depuis 2009, le Top 14 s'invite au cœur des fêtes. Le Boxing Day est devenu un rendez",
+   "chaine": [
+    "Canal+"
+   ],
+   "tvg": {
+    "Canal+": [
+     "CANAL+.UHD.HDR.fr",
+     "CANAL+.UHD.fr",
+     "CANAL+.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Canal Rugby Club - 1re édition",
+   "date": "2027-01-02",
+   "time": "19:39",
+   "desc": "En Direct.",
+   "chaine": [
+    "Canal+"
+   ],
+   "tvg": {
+    "Canal+": [
+     "Canal+.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Canal Rugby Club - 1re édition",
+   "date": "2027-01-02",
+   "time": "19:40",
+   "desc": "Le Canal Rugby Club met à l'honneur le Top 14, des reportages \"inside\" et des interviews de personnalités du rugby afin de décrypter les enj",
+   "chaine": [
+    "Canal+",
+    "Canal+ Live 1"
+   ],
+   "tvg": {
+    "Canal+": [
+     "CANAL+.UHD.HDR.fr",
+     "CANAL+.UHD.fr",
+     "CANAL+.fr"
+    ],
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Avant-match Top 14",
+   "date": "2027-01-02",
+   "time": "20:54",
+   "desc": "Le résumé des conférences de presse des protagonistes, les enjeux de la rencontre, et la présentation des deux équipes en lice à découvrir d",
+   "chaine": [
+    "Canal+",
+    "Canal+ Live 1"
+   ],
+   "tvg": {
+    "Canal+": [
+     "CANAL+.UHD.HDR.fr",
+     "CANAL+.UHD.fr",
+     "CANAL+.fr"
+    ],
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Bayonne / Toulouse",
+   "date": "2027-01-02",
+   "time": "21:00",
+   "desc": "L'Aviron Bayonnais accueille le Stade Toulousain, au stade Jean-Dauger, pour le compte de la 14e journée de Top 14. L'objectif des Basques e",
+   "chaine": [
+    "Canal+",
+    "Canal+ Live 1"
+   ],
+   "tvg": {
+    "Canal+": [
+     "CANAL+.UHD.HDR.fr",
+     "CANAL+.UHD.fr",
+     "CANAL+.fr",
+     "Canal+.fr"
+    ],
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Canal Rugby Club le débrief",
+   "date": "2027-01-02",
+   "time": "22:57",
+   "desc": "Le Canal Rugby Club, l'émission référence du rugby encadre le grand match en prime avec un avant match complet et un debrief. L'ensemble des",
+   "chaine": [
+    "Canal+",
+    "Canal+ Live 1"
+   ],
+   "tvg": {
+    "Canal+": [
+     "CANAL+.UHD.HDR.fr",
+     "CANAL+.UHD.fr",
+     "CANAL+.fr",
+     "Canal+.fr"
+    ],
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Canal Rugby Club le débrief",
+   "date": "2027-01-02",
+   "time": "23:16",
+   "desc": "Le Canal Rugby Club, l'émission référence du rugby encadre le grand match en prime avec un avant match complet et un debrief. L'ensemble des",
+   "chaine": [
+    "Canal+ Live 1"
+   ],
+   "tvg": {
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Bayonne / Toulouse",
+   "date": "2027-01-03",
+   "time": "00:05",
+   "desc": "L'Aviron Bayonnais accueille le Stade Toulousain, au stade Jean-Dauger, pour le compte de la 14e journée de Top 14. L'objectif des Basques e",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Bayonne / Toulouse",
+   "date": "2027-01-03",
+   "time": "00:06",
+   "desc": "Rugby",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "Canal+.Sport.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Lyon / Racing 92",
+   "date": "2027-01-03",
+   "time": "09:08",
+   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Lyon / Racing 92",
+   "date": "2027-01-03",
+   "time": "09:18",
+   "desc": "Rugby",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "Canal+.Sport.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "ASM Clermont / Vannes",
+   "date": "2027-01-03",
+   "time": "10:52",
+   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "ASM Clermont / Vannes",
+   "date": "2027-01-03",
+   "time": "11:02",
+   "desc": "Rugby",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "Canal+.Sport.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Stade Français Paris / Castres",
+   "date": "2027-01-03",
+   "time": "12:37",
+   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Stade Français Paris / Castres",
+   "date": "2027-01-03",
+   "time": "12:46",
+   "desc": "Rugby",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "Canal+.Sport.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Bordeaux-Bègles / Perpignan",
+   "date": "2027-01-03",
+   "time": "14:21",
+   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Bordeaux-Bègles / Perpignan",
+   "date": "2027-01-03",
+   "time": "14:30",
+   "desc": "Rugby",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "Canal+.Sport.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Bayonne / Toulouse",
+   "date": "2027-01-03",
+   "time": "16:05",
+   "desc": "L'Aviron Bayonnais accueille le Stade Toulousain, au stade Jean-Dauger, pour le compte de la 14e journée de Top 14. L'objectif des Basques e",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Bayonne / Toulouse",
+   "date": "2027-01-03",
+   "time": "16:14",
+   "desc": "Rugby",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "Canal+.Sport.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "La Rochelle / Pau",
+   "date": "2027-01-03",
+   "time": "17:50",
+   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "La Rochelle / Pau",
+   "date": "2027-01-03",
+   "time": "17:57",
+   "desc": "Rugby",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "Canal+.Sport.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Canal Rugby Club",
+   "date": "2027-01-03",
+   "time": "20:24",
+   "desc": "Le magazine met à l'honneur le Top 14 dont les rencontres sont proposées en exclusivité et en intégralité sur les chaînes Canal+. L'émission",
+   "chaine": [
+    "Canal+ Live 1"
+   ],
+   "tvg": {
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Canal Rugby Club",
+   "date": "2027-01-03",
+   "time": "20:25",
+   "desc": "Le magazine met à l'honneur le Top 14 dont les rencontres sont proposées en exclusivité et en intégralité sur les chaînes Canal+. L'émission",
+   "chaine": [
+    "Canal+"
+   ],
+   "tvg": {
+    "Canal+": [
+     "CANAL+.UHD.HDR.fr",
+     "CANAL+.UHD.fr",
+     "CANAL+.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Avant-match Top 14",
+   "date": "2027-01-03",
+   "time": "21:01",
+   "desc": "Le résumé des conférences de presse des protagonistes, les enjeux de la rencontre, et la présentation des deux équipes en lice à découvrir d",
+   "chaine": [
+    "Canal+",
+    "Canal+ Live 1"
+   ],
+   "tvg": {
+    "Canal+": [
+     "CANAL+.UHD.HDR.fr",
+     "CANAL+.UHD.fr",
+     "CANAL+.fr"
+    ],
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Toulon / Montpellier",
+   "date": "2027-01-03",
+   "time": "21:05",
+   "desc": "Cette affiche clôture la 14e journée du championnat et marque le début de la phase retour, ainsi que le premier match de l'année 2027 pour l",
+   "chaine": [
+    "Canal+",
+    "Canal+ Live 1"
+   ],
+   "tvg": {
+    "Canal+": [
+     "CANAL+.UHD.HDR.fr",
+     "CANAL+.UHD.fr",
+     "CANAL+.fr"
+    ],
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Canal Rugby Club le débrief",
+   "date": "2027-01-03",
+   "time": "23:02",
+   "desc": "Le Canal Rugby Club, l'émission référence du rugby encadre le grand match en prime avec un avant match complet et un debrief. L'ensemble des",
+   "chaine": [
+    "Canal+",
+    "Canal+ Live 1"
+   ],
+   "tvg": {
+    "Canal+": [
+     "CANAL+.UHD.HDR.fr",
+     "CANAL+.UHD.fr",
+     "CANAL+.fr"
+    ],
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Canal Rugby Club le débrief",
+   "date": "2027-01-03",
+   "time": "23:22",
+   "desc": "Le Canal Rugby Club, l'émission référence du rugby encadre le grand match en prime avec un avant match complet et un debrief. L'ensemble des",
+   "chaine": [
+    "Canal+ Live 1"
+   ],
+   "tvg": {
+    "Canal+ Live 1": [
+     "CANAL+LIVE.1.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Toulon / Montpellier",
+   "date": "2027-01-04",
+   "time": "00:24",
+   "desc": "Cette affiche clôture la 14e journée du championnat et marque le début de la phase retour, ainsi que le premier match de l'année 2027 pour l",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Les meilleurs moments",
+   "date": "2027-01-04",
+   "time": "06:59",
+   "desc": "La tournée de rugby néo-zélandaise en Afrique du Sud, présentée comme \"la plus grande rivalité du rugby\", est une tournée internationale pro",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Stade Français Paris / Castres",
+   "date": "2027-01-04",
+   "time": "09:02",
+   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Lyon / Racing 92",
+   "date": "2027-01-04",
+   "time": "10:47",
+   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Canal Rugby Club - 1re édition",
+   "date": "2027-01-04",
+   "time": "12:33",
+   "desc": "Le Canal Rugby Club met à l'honneur le Top 14, des reportages \"inside\" et des interviews de personnalités du rugby afin de décrypter les enj",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Bayonne / Toulouse",
+   "date": "2027-01-04",
+   "time": "13:43",
+   "desc": "L'Aviron Bayonnais accueille le Stade Toulousain, au stade Jean-Dauger, pour le compte de la 14e journée de Top 14. L'objectif des Basques e",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "ASM Clermont / Vannes",
+   "date": "2027-01-04",
+   "time": "16:54",
+   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Bordeaux-Bègles / Perpignan",
+   "date": "2027-01-04",
+   "time": "18:38",
+   "desc": "Retransmission d'un match du Top 14, championnat de France de rugby qui, chaque journée, voit s'affronter quatorze clubs professionnels.",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Canal Rugby Club",
+   "date": "2027-01-04",
+   "time": "20:24",
+   "desc": "Le magazine met à l'honneur le Top 14 dont les rencontres sont proposées en exclusivité et en intégralité sur les chaînes Canal+. L'émission",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Toulon / Montpellier",
+   "date": "2027-01-04",
+   "time": "21:00",
+   "desc": "Cette affiche clôture la 14e journée du championnat et marque le début de la phase retour, ainsi que le premier match de l'année 2027 pour l",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
+    ]
+   },
+   "cats": [
+    "rugby"
+   ],
+   "approx": false
+  },
+  {
+   "title": "Canal Rugby Club le débrief",
+   "date": "2027-01-04",
+   "time": "22:44",
+   "desc": "Le Canal Rugby Club, l'émission référence du rugby encadre le grand match en prime avec un avant match complet et un debrief. L'ensemble des",
+   "chaine": [
+    "Canal+ Sport"
+   ],
+   "tvg": {
+    "Canal+ Sport": [
+     "CANAL+SPORT.fr"
     ]
    },
    "cats": [
